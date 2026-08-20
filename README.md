@@ -1,0 +1,267 @@
+# Reproducibility files
+
+**Gender, Achievement, and Horizontal Stratification in Higher Education: Field-Specific Evidence from Large-Scale National Assessments in Colombia**
+
+Ricardo L. Gómez (corresponding author, rleon.gomez@udea.edu.co) and
+Ana María Suárez-Mesa
+College of Education, University of Antioquia, Medellín, Colombia 050013
+
+This repository contains the de-identified data, analysis code, and complete
+output required to reproduce every result reported in the article. No external
+data download, registration, or permission is required.
+
+---
+
+## Quick start
+
+From this directory:
+
+```bash
+pip install -r 02_Code/Python/requirements.txt
+
+python 02_Code/Python/01_fit_disaggregated.py     # field-specific models
+python 02_Code/Python/02_selection_weighting.py   # population benchmarking and reweighting
+python 02_Code/Python/04_make_figures.py          # figures
+```
+
+Total runtime is approximately two minutes on a standard laptop. The scripts
+overwrite the contents of `03_Results/`, which are supplied pre-computed so
+that results can be inspected without running anything.
+
+An R implementation of the same models is provided in `02_Code/R/` for readers
+who prefer it. The two implementations agree to within Monte Carlo error.
+
+---
+
+## Contents
+
+```text
+.
+|-- README.md                      This file
+|-- CODEBOOK.md                    Variable definitions and construction rules
+|-- MANIFEST.md                    Complete file listing
+|-- 01_Data/
+|   |-- analytic_model_field_data.csv    Main analytic file, knowledge area outcome
+|   |-- analytic_model_data.csv          Same sample, binary STEM outcome
+|   |-- analytic_model_cell_counts.csv   Cell counts, binary outcome
+|   |-- selection_cell_counts.csv        Population denominators by cell
+|   `-- selection_rates_marginal.csv     Population denominators, marginal
+|-- 02_Code/
+|   |-- Python/
+|   |   |-- bayes_model.py               Model implementation
+|   |   |-- 01_fit_disaggregated.py      Field-specific models
+|   |   |-- 02_selection_weighting.py    Benchmarking and reweighting
+|   |   |-- 03_population_scan.py        Builds denominators from raw records
+|   |   |-- 04_make_figures.py           Figures
+|   |   `-- requirements.txt
+|   `-- R/
+|       |-- 00_install_packages.R
+|       |-- 01_build_from_raw_and_analyze.R
+|       |-- 02_reproduce_from_processed.R
+|       `-- 03_disaggregated_by_field.R
+|-- 03_Results/
+|   |-- Tables/{aggregate,disaggregated,selection}/
+|   `-- Figures/{aggregate,disaggregated,selection}/
+`-- 04_Model/
+    `-- bayesian_logistic_laplace_fit.rds
+```
+
+---
+
+## Data
+
+### analytic_model_field_data.csv
+
+The primary analytic file. One row per student, 126,366 rows, 8 columns.
+
+| Variable | Type | Description |
+|---|---|---|
+| `gender` | factor | `Men` or `Women` |
+| `nse_model` | factor | Individual socioeconomic index from the secondary examination; `NO INFO` where missing |
+| `sb11_period` | factor | Secondary examination administration, `20142` through `20182` |
+| `math_q` | ordered | Within-cohort mathematics quintile, `Q1` to `Q5` |
+| `science_q` | ordered | Within-cohort natural sciences quintile |
+| `language_q` | ordered | Within-cohort language quintile |
+| `STEM_AREA` | binary | 1 if the programme falls in the conventional STEM grouping |
+| `area_conocimiento` | factor | Knowledge area, eight categories |
+
+Quintiles are computed on the **full population of examinees in each secondary
+administration**, before linkage to higher education records. `Q5` therefore
+denotes the top fifth of all students taking the examination in that cohort,
+not the top fifth of this sample. This property is what makes the population
+benchmarking in `02_selection_weighting.py` possible.
+
+### selection_cell_counts.csv
+
+Population denominators. One row per combination of gender, all three
+achievement quintiles, and cohort, with 2,119 cells covering 2,792,844
+secondary examinees.
+
+| Variable | Description |
+|---|---|
+| `N_pop` | Examinees in the cell, full secondary cohort |
+| `n_linked` | Of those, the number appearing in the analytic sample |
+
+The ratio `n_linked / N_pop` is the probability that a student with those
+characteristics reaches degree completion and enters the analytic population.
+This file contains counts only, no individual records.
+
+### Privacy
+
+All individual identifiers have been removed. The files contain no student
+identification numbers, no assessment linkage keys, no institution names, no
+programme names, and no geographic identifiers. Cell counts in
+`selection_cell_counts.csv` are aggregates.
+
+---
+
+## Code
+
+### bayes_model.py
+
+Bayesian logistic regression with a Laplace approximation. The linear
+predictor is
+
+```text
+logit(p) = b0 + b1*Women
+           + MathQ + SciQ + LangQ + NSE + Cohort
+           + Women x MathQ + Women x SciQ + Women x LangQ
+```
+
+with treatment contrasts throughout, reference categories `Men` and `Q1`.
+Priors are Normal(0, 2.5) for the intercept, Normal(0, 1.5) for main effects,
+and Normal(0, 1.0) for interactions. The posterior mode is located by
+penalised Newton-Raphson using the analytic Hessian, and the posterior is
+approximated by a multivariate normal centred at the mode with covariance
+equal to the inverse Hessian. Default 8,000 draws, seed 20260616.
+
+### 01_fit_disaggregated.py
+
+Fits one model per knowledge area, with the outcome defined as enrolment in
+that area versus any other area, for all eight areas. Writes predicted
+probabilities, same-quintile gender contrasts, one-quintile offset contrasts,
+and the region of practical equivalence probabilities.
+
+### 02_selection_weighting.py
+
+Computes the probability of entering the analytic population for each gender
+and achievement quintile against the full secondary cohort, then constructs
+inverse probability weights at the joint cell level, trims them at the 99th
+percentile, normalises them to preserve sample size, and refits the four STEM
+field models weighted.
+
+### 03_population_scan.py
+
+Documents how `selection_cell_counts.csv` was constructed from the raw
+secondary examination files. **Not required for reproduction**, since its
+output is already supplied. Included for transparency. Requires authorized
+access to the raw records; see below.
+
+### Reproducibility controls
+
+| Environment variable | Meaning | Default |
+|---|---|---|
+| `STEM_SEED` | Random seed | `20260616` |
+| `STEM_DRAWS` | Posterior draws | `8000` |
+| `STEM_ROPE` | Equivalence threshold, probability points | `0.01` |
+| `STEM_WEIGHT_TRIM` | Weight trimming percentile | `99` |
+
+Example:
+
+```bash
+STEM_DRAWS=2000 python 02_Code/Python/01_fit_disaggregated.py
+```
+
+---
+
+## Results
+
+### 03_Results/Tables/disaggregated/
+
+| File | Content |
+|---|---|
+| `01_field_shares_by_gender.csv` | Unadjusted enrolment shares by field and gender |
+| `03_field_predicted_probabilities.csv` | Predicted enrolment probability by field, gender, quintile |
+| `04_field_gender_contrasts_same_quintile.csv` | Gender differences at equal achievement, with equivalence probabilities |
+| `05_field_offset_contrasts.csv` | Women at quintile k+1 versus men at quintile k |
+| `06_field_fit_status.csv` | Field sizes, base rates, convergence |
+| `08_run_info.csv` | Seed, draws, sample size |
+
+### 03_Results/Tables/selection/
+
+| File | Content |
+|---|---|
+| `01_selection_rate_by_gender_quintile.csv` | Probability of entering the analytic population |
+| `02_ipw_vs_unweighted_contrasts.csv` | Primary and reweighted estimates side by side |
+
+### 03_Results/Tables/aggregate/
+
+Results from the pooled binary STEM specification, retained so that the
+consequences of aggregation can be inspected directly.
+
+### Figures
+
+| File | Content |
+|---|---|
+| `disaggregated/fig01_gender_gap_by_field` | Gender differences by field and quintile, all eight areas |
+| `disaggregated/fig02_predicted_probability_stem_fields` | Predicted probabilities, four STEM fields |
+| `selection/fig03_population_and_reweighting` | Population composition and reweighted engineering estimates |
+
+All figures are supplied in PNG and PDF.
+
+---
+
+## Rebuilding from raw records
+
+The raw assessment files are not redistributed here because they are large and
+contain student-level linkage keys. They are available from the Colombian
+Institute for Educational Evaluation open data repository at
+https://www.icfes.gov.co/data-icfes/.
+
+To rebuild from raw records, arrange them as follows:
+
+```text
+<root>/
+|-- dataSaber11/          SB11_20142.txt ... SB11_20182.TXT
+|-- dataSaberPro/         assessment files and programas_SNIES.xlsx
+`-- cruces-SB11-SBPRO/    linkage key files
+```
+
+then run `02_Code/R/01_build_from_raw_and_analyze.R` to regenerate the
+analytic file, and
+
+```bash
+ICFES_RAW_ROOT=<root> python 02_Code/Python/03_population_scan.py
+```
+
+to regenerate the population denominators. Delimiters differ across cohort
+files and are detected automatically from the header line.
+
+---
+
+## Scope
+
+The analytic population consists of students who completed an undergraduate
+degree and took the terminal competency assessment in 2022, which is a
+graduation requirement and therefore close to a census of that population.
+Because the secondary examination is also compulsory, the composition of this
+population relative to the full national cohort is directly measurable, and
+`02_selection_weighting.py` reports both the composition and estimates
+reweighted to that cohort.
+
+---
+
+## How to cite
+
+Gómez, R. L., & Suárez-Mesa, A. M. (2026). *Gender, achievement, and
+horizontal stratification in higher education: Field-specific evidence from
+large-scale national assessments in Colombia*. [Journal, volume, pages, DOI to
+be added on publication].
+
+Please cite the article when using these materials. Machine-readable metadata
+is in `CITATION.cff`.
+
+## Contact
+
+Ricardo L. Gómez, College of Education, University of Antioquia, Medellín,
+Colombia 050013. Email: rleon.gomez@udea.edu.co

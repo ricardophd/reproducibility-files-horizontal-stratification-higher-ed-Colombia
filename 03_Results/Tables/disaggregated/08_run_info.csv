@@ -1,0 +1,6 @@
+item,value
+seed,20260616.0
+posterior_draws,8000.0
+rope_probability_points,0.01
+analytic_n,126366.0
+fields_fitted,8.0

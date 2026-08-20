@@ -1,0 +1,97 @@
+field_id,field_label,subject,subject_label,comparison,diff_pp,lo_pp,hi_pp,pr_women_higher,is_stem
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Women Q2 vs Men Q1,-9.273119635266127,-11.685720630531119,-6.938950035817179,0.0,True
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Women Q3 vs Men Q2,-12.375444720946131,-14.437416738624767,-10.462090394260047,0.0,True
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Women Q4 vs Men Q3,-14.586566558296731,-16.452582822603297,-12.712707678115198,0.0,True
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Women Q5 vs Men Q4,-7.451013816578744,-9.659049342349729,-5.249316744717554,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Women Q2 vs Men Q1,-12.917261868245749,-15.508908136421852,-10.509389672152256,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Women Q3 vs Men Q2,-16.134421418511614,-18.195916922976227,-13.99878923375196,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Women Q4 vs Men Q3,-16.06604808514517,-17.92841704004975,-14.245757298479923,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Women Q5 vs Men Q4,-16.270510700599377,-18.347042248344714,-14.201757005759951,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Women Q2 vs Men Q1,-22.591501116261348,-25.372769505024767,-19.91467260179132,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Women Q3 vs Men Q2,-20.459820643400867,-22.47281695581934,-18.501397972981426,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Women Q4 vs Men Q3,-18.709902217594234,-20.51038746456602,-16.975960500240344,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Women Q5 vs Men Q4,-16.716312094832634,-18.40192182154881,-15.057158343915189,0.0,True
+health,Health sciences,math,Mathematics,Women Q2 vs Men Q1,3.8048998859907917,2.64510111824344,4.861690703834571,1.0,True
+health,Health sciences,math,Mathematics,Women Q3 vs Men Q2,4.768023172949193,3.9511477061675486,5.529865656452902,1.0,True
+health,Health sciences,math,Mathematics,Women Q4 vs Men Q3,4.7058600514112685,3.9857258313632045,5.4338813376570645,1.0,True
+health,Health sciences,math,Mathematics,Women Q5 vs Men Q4,5.430801190997871,4.679378070254033,6.215757252632908,1.0,True
+health,Health sciences,science,Natural sciences,Women Q2 vs Men Q1,4.560410667630707,3.606774700111384,5.4607421621703764,1.0,True
+health,Health sciences,science,Natural sciences,Women Q3 vs Men Q2,5.190324490042254,4.439502223910308,5.937457356462507,1.0,True
+health,Health sciences,science,Natural sciences,Women Q4 vs Men Q3,6.000250286937731,5.217882049753241,6.7917246178852,1.0,True
+health,Health sciences,science,Natural sciences,Women Q5 vs Men Q4,7.952850456057947,6.923579010428487,9.029028100344807,1.0,True
+health,Health sciences,language,Language,Women Q2 vs Men Q1,5.664964503425404,4.80833304200304,6.499781442931305,1.0,True
+health,Health sciences,language,Language,Women Q3 vs Men Q2,4.733981662355132,3.9789656715884343,5.460467143833584,1.0,True
+health,Health sciences,language,Language,Women Q4 vs Men Q3,4.295262848014445,3.6104111130435608,4.957713863556978,1.0,True
+health,Health sciences,language,Language,Women Q5 vs Men Q4,4.004484770941419,3.2725513653118745,4.72062341941596,1.0,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Women Q2 vs Men Q1,-0.2934708904582666,-0.9384953945236533,0.15125607503067925,0.10975,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Women Q3 vs Men Q2,0.039817573958416015,-0.3720066361493273,0.3553775476733263,0.58825,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Women Q4 vs Men Q3,0.12307994089441826,-0.20659525071833668,0.42547739827072556,0.781125,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Women Q5 vs Men Q4,0.5618249291542411,0.14064178123144047,1.0107975804692788,0.995875,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Women Q2 vs Men Q1,0.13814576332638084,-0.20806994472736368,0.41742604682710865,0.809125,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Women Q3 vs Men Q2,0.21820485771325313,-0.10539127676339478,0.49965251199597877,0.9125,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Women Q4 vs Men Q3,0.12451986559420206,-0.20772851117913815,0.43143456035835925,0.780625,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Women Q5 vs Men Q4,0.8812429557978628,0.4132067291757581,1.4081864017375767,1.0,True
+math_natsci,Mathematics and natural sciences,language,Language,Women Q2 vs Men Q1,0.08051553743417435,-0.3810704018828878,0.4375299507420022,0.646625,True
+math_natsci,Mathematics and natural sciences,language,Language,Women Q3 vs Men Q2,0.13606272279219492,-0.18003028044230263,0.4053154484478039,0.81525,True
+math_natsci,Mathematics and natural sciences,language,Language,Women Q4 vs Men Q3,0.08961271242198532,-0.2352692315957131,0.3772283708916306,0.72575,True
+math_natsci,Mathematics and natural sciences,language,Language,Women Q5 vs Men Q4,0.15229536262725968,-0.17515697924091586,0.4518172047651774,0.83625,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Women Q2 vs Men Q1,-0.3177179430159853,-0.9798514242330731,0.1973686697361141,0.121125,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Women Q3 vs Men Q2,-0.36739233276062744,-0.9045156006732563,0.04876336938668979,0.043125,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Women Q4 vs Men Q3,-0.3746124879712571,-0.8308890503870721,0.02987716917257819,0.034875,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Women Q5 vs Men Q4,-0.5544259095040065,-1.0058231504842334,-0.15656651607793962,0.003875,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Women Q2 vs Men Q1,-0.3889760290139475,-0.9382481286040624,0.010376381352333602,0.029,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Women Q3 vs Men Q2,-0.12298427065438357,-0.5694731608462432,0.26499408758704923,0.270375,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Women Q4 vs Men Q3,-0.26639979734716684,-0.7304040792111496,0.14953250937532386,0.104,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Women Q5 vs Men Q4,-0.06346511836546444,-0.5350520898516375,0.4009495241634282,0.38925,True
+agronomy,Agronomy and veterinary sciences,language,Language,Women Q2 vs Men Q1,-0.5920165717814247,-1.2769376294189787,-0.0639104007801281,0.012125,True
+agronomy,Agronomy and veterinary sciences,language,Language,Women Q3 vs Men Q2,-0.26149165368937455,-0.6975047635742933,0.10387139819090982,0.084625,True
+agronomy,Agronomy and veterinary sciences,language,Language,Women Q4 vs Men Q3,-0.4494632244065137,-0.8977308098422971,-0.06667061890336615,0.009,True
+agronomy,Agronomy and veterinary sciences,language,Language,Women Q5 vs Men Q4,-0.295651254072755,-0.7129494275666648,0.06504951457535245,0.056125,True
+economics,"Economics, business and accounting",math,Mathematics,Women Q2 vs Men Q1,3.8216713342809556,1.0887974405656422,6.5048357850518,0.99725,False
+economics,"Economics, business and accounting",math,Mathematics,Women Q3 vs Men Q2,3.6673142669254837,1.4448494980909334,5.761939382042415,0.99975,False
+economics,"Economics, business and accounting",math,Mathematics,Women Q4 vs Men Q3,4.817845057992281,2.875484655207492,6.79365639063372,1.0,False
+economics,"Economics, business and accounting",math,Mathematics,Women Q5 vs Men Q4,1.834627828442284,-0.24324185297369608,3.9183509069803666,0.956,False
+economics,"Economics, business and accounting",science,Natural sciences,Women Q2 vs Men Q1,1.6960654857432755,-1.1624470523333086,4.364709420487554,0.8835,False
+economics,"Economics, business and accounting",science,Natural sciences,Women Q3 vs Men Q2,1.7099395933492079,-0.4425976552114738,3.9129068320587304,0.937625,False
+economics,"Economics, business and accounting",science,Natural sciences,Women Q4 vs Men Q3,1.362239737085011,-0.5587495685144124,3.2747785430141763,0.915375,False
+economics,"Economics, business and accounting",science,Natural sciences,Women Q5 vs Men Q4,-1.6667266537538667,-3.562249872871122,0.23720757881217236,0.042125,False
+economics,"Economics, business and accounting",language,Language,Women Q2 vs Men Q1,0.2360391986419963,-2.4663930319352527,2.8488634230060996,0.568,False
+economics,"Economics, business and accounting",language,Language,Women Q3 vs Men Q2,0.32152773049927696,-1.7192568018003709,2.2949562279168805,0.6285,False
+economics,"Economics, business and accounting",language,Language,Women Q4 vs Men Q3,-1.1189518180024978,-2.9791599848968264,0.7074845417156195,0.109125,False
+economics,"Economics, business and accounting",language,Language,Women Q5 vs Men Q4,-5.585773647816153,-7.461256918839173,-3.7580956091433455,0.0,False
+social_sci,Social sciences and humanities,math,Mathematics,Women Q2 vs Men Q1,2.3955675662027303,-1.2902805876219514,6.196499267242748,0.8995,False
+social_sci,Social sciences and humanities,math,Mathematics,Women Q3 vs Men Q2,2.66912048107224,-0.08375737625820895,5.2638621520951,0.97075,False
+social_sci,Social sciences and humanities,math,Mathematics,Women Q4 vs Men Q3,4.552921748988206,2.4010870470516035,6.713381643878057,1.0,False
+social_sci,Social sciences and humanities,math,Mathematics,Women Q5 vs Men Q4,0.6821385148438983,-1.2734603999769534,2.6263362670089165,0.753625,False
+social_sci,Social sciences and humanities,science,Natural sciences,Women Q2 vs Men Q1,4.728538991292974,1.26372186663444,8.004485311324018,0.9975,False
+social_sci,Social sciences and humanities,science,Natural sciences,Women Q3 vs Men Q2,7.115625235203438,4.5830544112680975,9.714905608131884,1.0,False
+social_sci,Social sciences and humanities,science,Natural sciences,Women Q4 vs Men Q3,6.393225800007338,4.18122859038031,8.580190402695138,1.0,False
+social_sci,Social sciences and humanities,science,Natural sciences,Women Q5 vs Men Q4,4.041519683793715,1.751503117906886,6.316274551709874,0.999875,False
+social_sci,Social sciences and humanities,language,Language,Women Q2 vs Men Q1,14.266349007930506,11.683780218486723,16.75943044914861,1.0,False
+social_sci,Social sciences and humanities,language,Language,Women Q3 vs Men Q2,13.731472762438043,11.55408070366015,15.838305353802493,1.0,False
+social_sci,Social sciences and humanities,language,Language,Women Q4 vs Men Q3,13.863577556094404,11.655810604504985,15.997192989084255,1.0,False
+social_sci,Social sciences and humanities,language,Language,Women Q5 vs Men Q4,17.095181173062613,14.634807544371306,19.48020764773301,1.0,False
+education,Education,math,Mathematics,Women Q2 vs Men Q1,-1.6665404413625544,-3.6493255200580292,0.1554570035747797,0.03725,False
+education,Education,math,Mathematics,Women Q3 vs Men Q2,0.10124666548049499,-1.1998519551795266,1.2512228706832544,0.565875,False
+education,Education,math,Mathematics,Women Q4 vs Men Q3,-0.18174154168155848,-1.2036599450954981,0.8256970931853257,0.36475,False
+education,Education,math,Mathematics,Women Q5 vs Men Q4,-2.513923467662403,-3.5413869510768525,-1.5370340605015893,0.0,False
+education,Education,science,Natural sciences,Women Q2 vs Men Q1,-0.18510051297797245,-1.8606485710530938,1.2890728671465859,0.401375,False
+education,Education,science,Natural sciences,Women Q3 vs Men Q2,0.22839240208559972,-0.9862624266116357,1.4090878825319293,0.649125,False
+education,Education,science,Natural sciences,Women Q4 vs Men Q3,0.8180591223581078,-0.25096573496578334,1.8656399497609555,0.931875,False
+education,Education,science,Natural sciences,Women Q5 vs Men Q4,0.5941847557676821,-0.5054475178900875,1.6911145594343153,0.85875,False
+education,Education,language,Language,Women Q2 vs Men Q1,0.9952779823248686,-0.4853483685367572,2.3506458757709727,0.908,False
+education,Education,language,Language,Women Q3 vs Men Q2,1.2454221409433925,0.19737542357117743,2.22533149035832,0.98925,False
+education,Education,language,Language,Women Q4 vs Men Q3,1.8579242025186196,0.7695257059535768,2.8954689473756456,0.999875,False
+education,Education,language,Language,Women Q5 vs Men Q4,1.9195598049169345,0.6813996479339405,3.0992648674039875,0.998875,False
+fine_arts,Fine arts,math,Mathematics,Women Q2 vs Men Q1,-1.4923196062133584,-2.904876524087927,-0.3770137814638649,0.002375,False
+fine_arts,Fine arts,math,Mathematics,Women Q3 vs Men Q2,-1.0742265488404905,-2.020100313369488,-0.3269499303251195,0.001375,False
+fine_arts,Fine arts,math,Mathematics,Women Q4 vs Men Q3,-0.2971791622432872,-0.9245176230394971,0.27779125964255247,0.15525,False
+fine_arts,Fine arts,math,Mathematics,Women Q5 vs Men Q4,-0.1446327838580362,-0.7459002949864328,0.4209851281545035,0.307125,False
+fine_arts,Fine arts,science,Natural sciences,Women Q2 vs Men Q1,0.2630962903939356,-0.5927210125838659,0.973185834992938,0.74775,False
+fine_arts,Fine arts,science,Natural sciences,Women Q3 vs Men Q2,-0.25918682030759577,-0.9817180935407044,0.3991329309606627,0.221625,False
+fine_arts,Fine arts,science,Natural sciences,Women Q4 vs Men Q3,-0.3090191672134526,-0.9457035596339066,0.27012074154688104,0.150375,False
+fine_arts,Fine arts,science,Natural sciences,Women Q5 vs Men Q4,-0.1384532223137884,-0.7871332226702838,0.4842247061616849,0.3315,False
+fine_arts,Fine arts,language,Language,Women Q2 vs Men Q1,0.27147706060660964,-0.45580968463246363,0.8924838067439903,0.78,False
+fine_arts,Fine arts,language,Language,Women Q3 vs Men Q2,0.14384990851773177,-0.4606499226270464,0.6790440142795082,0.691875,False
+fine_arts,Fine arts,language,Language,Women Q4 vs Men Q3,0.3845635922318035,-0.2752579160465214,0.9969760407880952,0.885125,False
+fine_arts,Fine arts,language,Language,Women Q5 vs Men Q4,-0.03664876276364103,-0.8215062812230478,0.6880509040885626,0.461,False

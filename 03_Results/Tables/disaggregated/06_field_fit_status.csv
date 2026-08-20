@@ -1,0 +1,9 @@
+field_id,field_label,is_stem,n_in_field,base_rate_pct,newton_steps,n_parameters
+engineering,"Engineering, architecture and urbanism",True,32894,26.030736115727333,7,38
+health,Health sciences,True,13924,11.018786698953832,7,38
+math_natsci,Mathematics and natural sciences,True,2791,2.208663722836839,10,38
+agronomy,Agronomy and veterinary sciences,True,2008,1.5890350252441323,11,38
+economics,"Economics, business and accounting",False,30622,24.232784134973016,6,38
+social_sci,Social sciences and humanities,False,30786,24.362565880062675,6,38
+education,Education,False,9546,7.55424718674327,9,38
+fine_arts,Fine arts,False,3795,3.003181235458905,9,38

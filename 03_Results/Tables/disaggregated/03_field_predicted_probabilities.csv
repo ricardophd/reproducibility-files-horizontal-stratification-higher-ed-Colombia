@@ -1,0 +1,241 @@
+field_id,field_label,is_stem,subject,subject_label,gender,quintile,median,lo,hi
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Men,Q1,19.591199671449345,17.38446109666839,21.889165264649
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Men,Q2,25.70883163948111,23.910431549530667,27.641819065599414
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Men,Q3,30.731406594252874,29.090126736503752,32.46207714368927
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Men,Q4,33.84146963908714,32.23055785129844,35.52300817275084
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Men,Q5,47.02793819808101,45.03444073465548,49.026136813451124
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Women,Q1,8.107946978603605,7.165099751284422,9.152309774186286
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Women,Q2,10.315986366247246,9.509356324479562,11.185159044006184
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Women,Q3,13.33040565750333,12.491389541388859,14.17747836505001
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Women,Q4,16.151517083192633,15.142972049573237,17.174954365298593
+engineering,"Engineering, architecture and urbanism",True,math,Mathematics,Women,Q5,26.399158476507502,24.83703637759645,28.038604252619365
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Men,Q1,24.873209964371412,22.585845444180013,27.31105190684045
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Men,Q2,29.448531696733895,27.475426748010847,31.4408154177984
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Men,Q3,30.731406594252874,29.090126736503752,32.46207714368927
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Men,Q4,34.469718639247084,32.7459470048087,36.210829484243476
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Men,Q5,40.0774254097945,38.05835102925828,42.12062322148371
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Women,Q1,10.144206029425366,9.053690005644986,11.358115826047928
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Women,Q2,11.939549228579326,11.017916156293147,12.969110350596477
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Women,Q3,13.33040565750333,12.491389541388859,14.17747836505001
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Women,Q4,14.670945188938575,13.743804024683195,15.63683313272094
+engineering,"Engineering, architecture and urbanism",True,science,Natural sciences,Women,Q5,18.17888689980508,16.947154162553332,19.477737970486473
+engineering,"Engineering, architecture and urbanism",True,language,Language,Men,Q1,36.90464791697624,34.37493843056981,39.55758989572667
+engineering,"Engineering, architecture and urbanism",True,language,Language,Men,Q2,33.773486425327334,31.980805288497276,35.688805379598286
+engineering,"Engineering, architecture and urbanism",True,language,Language,Men,Q3,30.731406594252874,29.090126736503752,32.46207714368927
+engineering,"Engineering, architecture and urbanism",True,language,Language,Men,Q4,27.148898638774067,25.619304383403975,28.72661146079739
+engineering,"Engineering, architecture and urbanism",True,language,Language,Men,Q5,24.17063416596783,22.667682347181856,25.739034483602342
+engineering,"Engineering, architecture and urbanism",True,language,Language,Women,Q1,14.273254120508675,12.83327001366551,15.864112775785827
+engineering,"Engineering, architecture and urbanism",True,language,Language,Women,Q2,14.299987372854329,13.306983193506147,15.375634074747078
+engineering,"Engineering, architecture and urbanism",True,language,Language,Women,Q3,13.33040565750333,12.491389541388859,14.17747836505001
+engineering,"Engineering, architecture and urbanism",True,language,Language,Women,Q4,12.023057962343234,11.273890815591942,12.811097893559625
+engineering,"Engineering, architecture and urbanism",True,language,Language,Women,Q5,10.437191502829254,9.725041733136779,11.166176629884804
+health,Health sciences,True,math,Mathematics,Men,Q1,3.7514690770222603,2.935149437817232,4.745555093648758
+health,Health sciences,True,math,Mathematics,Men,Q2,3.1332868930833953,2.6167681329954564,3.7643495041465656
+health,Health sciences,True,math,Mathematics,Men,Q3,3.081086761364096,2.6539030644089303,3.5839502205199185
+health,Health sciences,True,math,Mathematics,Men,Q4,2.620678075228762,2.2600870072026975,3.0418404406279955
+health,Health sciences,True,math,Mathematics,Men,Q5,2.596636615177707,2.212347438563144,3.0396936704036936
+health,Health sciences,True,math,Mathematics,Women,Q1,7.604338777321697,6.7727296413643225,8.52010127567259
+health,Health sciences,True,math,Mathematics,Women,Q2,7.559159567881299,6.9327991814444765,8.252029484320794
+health,Health sciences,True,math,Mathematics,Women,Q3,7.905870959852594,7.315092179651825,8.507279356920368
+health,Health sciences,True,math,Mathematics,Women,Q4,7.793200955490137,7.1857766744592,8.423445674284764
+health,Health sciences,True,math,Mathematics,Women,Q5,8.05979229908914,7.377399324097975,8.793720895248237
+health,Health sciences,True,science,Natural sciences,Men,Q1,2.895541599639399,2.2922277383063907,3.6474938869769478
+health,Health sciences,True,science,Natural sciences,Men,Q2,2.703264933386531,2.2304319912709225,3.2619772308780317
+health,Health sciences,True,science,Natural sciences,Men,Q3,3.081086761364096,2.6539030644089303,3.5839502205199185
+health,Health sciences,True,science,Natural sciences,Men,Q4,3.559311587144641,3.0822096005516473,4.087854925117631
+health,Health sciences,True,science,Natural sciences,Men,Q5,4.989945836987705,4.295229821798616,5.799727283414696
+health,Health sciences,True,science,Natural sciences,Women,Q1,6.339667477923319,5.6282777088446805,7.146935765575817
+health,Health sciences,True,science,Natural sciences,Women,Q2,7.457761047897721,6.817296317998503,8.17830811013892
+health,Health sciences,True,science,Natural sciences,Women,Q3,7.905870959852594,7.315092179651825,8.507279356920368
+health,Health sciences,True,science,Natural sciences,Women,Q4,9.08334337238044,8.407725878856883,9.805504973564968
+health,Health sciences,True,science,Natural sciences,Women,Q5,11.516398616825333,10.577180217387697,12.524444674950983
+health,Health sciences,True,language,Language,Men,Q1,2.307685018409631,1.833878412134629,2.9158143496943105
+health,Health sciences,True,language,Language,Men,Q2,3.1683724469308663,2.6986604007942274,3.7171913287843075
+health,Health sciences,True,language,Language,Men,Q3,3.081086761364096,2.6539030644089303,3.5839502205199185
+health,Health sciences,True,language,Language,Men,Q4,3.2950532814683715,2.842544993317998,3.8200572522662486
+health,Health sciences,True,language,Language,Men,Q5,4.151220450859098,3.5574860981393717,4.830353678548378
+health,Health sciences,True,language,Language,Women,Q1,7.439391871585671,6.597762410076326,8.384656886256776
+health,Health sciences,True,language,Language,Women,Q2,7.980454777210906,7.321960936323739,8.689223331970888
+health,Health sciences,True,language,Language,Women,Q3,7.905870959852594,7.315092179651825,8.507279356920368
+health,Health sciences,True,language,Language,Women,Q4,7.381493655516061,6.841098574776401,7.954345556671111
+health,Health sciences,True,language,Language,Women,Q5,7.310518265522726,6.735643531279764,7.895833153389667
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Men,Q1,0.9465842581877847,0.5646946128664574,1.5697464295185832
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Men,Q2,0.7419679051097767,0.4907250802062793,1.1343452992040035
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Men,Q3,0.773119761071899,0.5613403211575135,1.0687481601113455
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Men,Q4,0.8935073917347318,0.6727164897791336,1.2033819723866193
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Men,Q5,1.3890816218835589,1.030259599947334,1.8800142884507667
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Women,Q1,0.6465714220513396,0.4251920864071515,0.9754126463579402
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Women,Q2,0.6533847869495011,0.4899488634605322,0.8769015411597608
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Women,Q3,0.7830660948262788,0.6185577673382752,0.9813829498691782
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Women,Q4,0.898137964714216,0.7063808927572875,1.1318182434812365
+math_natsci,Mathematics and natural sciences,True,math,Mathematics,Women,Q5,1.4629940671245634,1.1463438018097654,1.867666756659063
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Men,Q1,0.44868109289795416,0.26149237950189536,0.7634370851094409
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Men,Q2,0.5599923181732812,0.3580604120116425,0.8655927216417638
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Men,Q3,0.773119761071899,0.5613403211575135,1.0687481601113455
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Men,Q4,0.8466330740489988,0.6219626257723267,1.1426665859788248
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Men,Q5,1.7935981022397969,1.3185996494933032,2.4302897744613743
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Women,Q1,0.312983595558291,0.19243685022251203,0.5061426530478155
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Women,Q2,0.584825974859073,0.4306799544924522,0.8041790863386503
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Women,Q3,0.7830660948262788,0.6185577673382752,0.9813829498691782
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Women,Q4,0.8991993874113813,0.7094343940942135,1.1325644349045196
+math_natsci,Mathematics and natural sciences,True,science,Natural sciences,Women,Q5,1.7297825340636028,1.3512779561254886,2.2111770522857848
+math_natsci,Mathematics and natural sciences,True,language,Language,Men,Q1,0.717388287912256,0.44953878940489467,1.1410835166641418
+math_natsci,Mathematics and natural sciences,True,language,Language,Men,Q2,0.6449007034805548,0.45096034175974253,0.9292952412085884
+math_natsci,Mathematics and natural sciences,True,language,Language,Men,Q3,0.773119761071899,0.5613403211575135,1.0687481601113455
+math_natsci,Mathematics and natural sciences,True,language,Language,Men,Q4,0.7595214958449001,0.5538010145707815,1.0412429669189114
+math_natsci,Mathematics and natural sciences,True,language,Language,Men,Q5,0.8680703807403175,0.6286152679204093,1.1979321218284098
+math_natsci,Mathematics and natural sciences,True,language,Language,Women,Q1,0.730043364934347,0.4790761664635203,1.1092980395473777
+math_natsci,Mathematics and natural sciences,True,language,Language,Women,Q2,0.7955301550298537,0.6055360643888367,1.0515282648899094
+math_natsci,Mathematics and natural sciences,True,language,Language,Women,Q3,0.7830660948262788,0.6185577673382752,0.9813829498691782
+math_natsci,Mathematics and natural sciences,True,language,Language,Women,Q4,0.8651771002185896,0.6944687086697672,1.0794051350787799
+math_natsci,Mathematics and natural sciences,True,language,Language,Women,Q5,0.9145244230715145,0.7273162449772075,1.1403884801680217
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Men,Q1,1.3056784173828524,0.8566193179322412,1.952062071351999
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Men,Q2,1.4055062200887285,1.0310541814235952,1.9251226165493942
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Men,Q3,1.508321459205217,1.1715053839845235,1.9572748616461924
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Men,Q4,1.5314431626267242,1.2004457459699711,1.9662031878490513
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Men,Q5,1.0425180486372156,0.7808336699829816,1.3825781753615423
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Women,Q1,0.7211097347438309,0.5068256841160671,1.022082870892347
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Women,Q2,0.986157948804063,0.7739050824353529,1.2648016648996994
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Women,Q3,1.03629876717219,0.8331901908305067,1.2721388485053247
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Women,Q4,1.134670175928465,0.9069252521927871,1.407681198786085
+agronomy,Agronomy and veterinary sciences,True,math,Mathematics,Women,Q5,0.9765703901096865,0.7630600272512954,1.246932518462084
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Men,Q1,1.1134145707873149,0.7494591389049244,1.6453059597980582
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Men,Q2,1.1577954784289128,0.8279930655939263,1.6009392027843392
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Men,Q3,1.508321459205217,1.1715053839845235,1.9572748616461924
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Men,Q4,1.4294630055059916,1.1032104900235151,1.841170759534986
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Men,Q5,1.5243284086174642,1.138562153351267,2.0371709267913896
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Women,Q1,0.7164162986757481,0.5103464290068267,1.0068391741603102
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Women,Q2,0.7179741967860515,0.5482283311977362,0.9501754403104868
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Women,Q3,1.03629876717219,0.8331901908305067,1.2721388485053247
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Women,Q4,1.2441499780663259,1.0031795254652376,1.5422787382215868
+agronomy,Agronomy and veterinary sciences,True,science,Natural sciences,Women,Q5,1.3636123086362792,1.067052877125254,1.7396162107886728
+agronomy,Agronomy and veterinary sciences,True,language,Language,Men,Q1,1.6324633563732267,1.1617070096526265,2.307747473876486
+agronomy,Agronomy and veterinary sciences,True,language,Language,Men,Q2,1.2955980022347895,0.9818326638203883,1.7174140184471585
+agronomy,Agronomy and veterinary sciences,True,language,Language,Men,Q3,1.508321459205217,1.1715053839845235,1.9572748616461924
+agronomy,Agronomy and veterinary sciences,True,language,Language,Men,Q4,1.317370930628127,1.0105936788126797,1.7115411705494923
+agronomy,Agronomy and veterinary sciences,True,language,Language,Men,Q5,0.9279257957826738,0.6902809430731454,1.2470482656284003
+agronomy,Agronomy and veterinary sciences,True,language,Language,Women,Q1,1.1859908598056013,0.8562480218259866,1.6509229332941862
+agronomy,Agronomy and veterinary sciences,True,language,Language,Women,Q2,1.0357170223571142,0.8146403716927159,1.3201947968697936
+agronomy,Agronomy and veterinary sciences,True,language,Language,Women,Q3,1.03629876717219,0.8331901908305067,1.2721388485053247
+agronomy,Agronomy and veterinary sciences,True,language,Language,Women,Q4,1.0608499232595703,0.8611045234014008,1.3029560869452166
+agronomy,Agronomy and veterinary sciences,True,language,Language,Women,Q5,1.0228138469706745,0.8174853573104481,1.266040127303426
+economics,"Economics, business and accounting",False,math,Mathematics,Men,Q1,23.545403891377394,21.148374536411275,26.022313687148085
+economics,"Economics, business and accounting",False,math,Mathematics,Men,Q2,26.13711239980072,24.30186510358412,28.10433926503543
+economics,"Economics, business and accounting",False,math,Mathematics,Men,Q3,27.45587399154391,25.878108742820466,29.143420957139877
+economics,"Economics, business and accounting",False,math,Mathematics,Men,Q4,29.645022188590676,28.07005339516804,31.312841055099327
+economics,"Economics, business and accounting",False,math,Mathematics,Men,Q5,27.280265122996443,25.56503261707001,29.032731804920232
+economics,"Economics, business and accounting",False,math,Mathematics,Women,Q1,23.931460564159938,22.37012366346476,25.561476376124943
+economics,"Economics, business and accounting",False,math,Mathematics,Women,Q2,27.362207111320956,26.082872109544887,28.692235941033704
+economics,"Economics, business and accounting",False,math,Mathematics,Women,Q3,29.812859412127178,28.60582327675873,30.974479138619387
+economics,"Economics, business and accounting",False,math,Mathematics,Women,Q4,32.28646387026457,30.967874713844935,33.5873060506736
+economics,"Economics, business and accounting",False,math,Mathematics,Women,Q5,31.481819113362153,29.989451112827197,33.024134534679646
+economics,"Economics, business and accounting",False,science,Natural sciences,Men,Q1,27.9581635865516,25.53815927698413,30.499438014065444
+economics,"Economics, business and accounting",False,science,Natural sciences,Men,Q2,28.083124797029146,26.13281362407307,30.05795051003891
+economics,"Economics, business and accounting",False,science,Natural sciences,Men,Q3,27.45587399154391,25.878108742820466,29.143420957139877
+economics,"Economics, business and accounting",False,science,Natural sciences,Men,Q4,24.524695576039203,23.025094020581758,26.060596918467105
+economics,"Economics, business and accounting",False,science,Natural sciences,Men,Q5,18.23121742316108,16.885372835907045,19.668573103233143
+economics,"Economics, business and accounting",False,science,Natural sciences,Women,Q1,29.166325204531397,27.448356211884235,30.976228727663752
+economics,"Economics, business and accounting",False,science,Natural sciences,Women,Q2,29.623422582703064,28.244924249374602,31.08069896392293
+economics,"Economics, business and accounting",False,science,Natural sciences,Women,Q3,29.812859412127178,28.60582327675873,30.974479138619387
+economics,"Economics, business and accounting",False,science,Natural sciences,Women,Q4,28.83518451929555,27.58588305397407,30.076592702105735
+economics,"Economics, business and accounting",False,science,Natural sciences,Women,Q5,22.845857858615094,21.597192464739724,24.14839960615158
+economics,"Economics, business and accounting",False,language,Language,Men,Q1,30.714807484623112,28.42180329998133,33.163359233276935
+economics,"Economics, business and accounting",False,language,Language,Men,Q2,29.470368701944576,27.737204280501803,31.296377607189168
+economics,"Economics, business and accounting",False,language,Language,Men,Q3,27.45587399154391,25.878108742820466,29.143420957139877
+economics,"Economics, business and accounting",False,language,Language,Men,Q4,26.88053474033737,25.30555677398428,28.527884992203695
+economics,"Economics, business and accounting",False,language,Language,Men,Q5,23.544475605762415,21.967153690478916,25.194177064408695
+economics,"Economics, business and accounting",False,language,Language,Women,Q1,31.423254862102855,29.601941095860056,33.34267682697449
+economics,"Economics, business and accounting",False,language,Language,Women,Q2,30.949038033211863,29.599719087002647,32.32597225145187
+economics,"Economics, business and accounting",False,language,Language,Women,Q3,29.812859412127178,28.60582327675873,30.974479138619387
+economics,"Economics, business and accounting",False,language,Language,Women,Q4,26.346051337946296,25.25108641181128,27.447536020472928
+economics,"Economics, business and accounting",False,language,Language,Women,Q5,21.3058099305199,20.24997884558682,22.36717001921826
+social_sci,Social sciences and humanities,False,math,Mathematics,Men,Q1,41.49253784604198,38.03599367651639,44.905543973123336
+social_sci,Social sciences and humanities,False,math,Mathematics,Men,Q2,35.27619004170762,32.92828400056275,37.76090910529061
+social_sci,Social sciences and humanities,False,math,Mathematics,Men,Q3,28.365326412438385,26.564820053496913,30.25820622885836
+social_sci,Social sciences and humanities,False,math,Mathematics,Men,Q4,22.85179374894892,21.321081625020646,24.485408891485942
+social_sci,Social sciences and humanities,False,math,Mathematics,Men,Q5,14.35840467316109,13.147744223431978,15.657122152307643
+social_sci,Social sciences and humanities,False,math,Mathematics,Women,Q1,49.65816838813644,47.5509929458157,51.736608397246364
+social_sci,Social sciences and humanities,False,math,Mathematics,Women,Q2,43.89185700436109,42.3160447651853,45.48742148748977
+social_sci,Social sciences and humanities,False,math,Mathematics,Women,Q3,37.9400777218319,36.57495785952228,39.2465611442115
+social_sci,Social sciences and humanities,False,math,Mathematics,Women,Q4,32.92270953245794,31.575582928417806,34.258862093864856
+social_sci,Social sciences and humanities,False,math,Mathematics,Women,Q5,23.538161930443604,22.293424932710927,24.85013908381169
+social_sci,Social sciences and humanities,False,science,Natural sciences,Men,Q1,36.21168131505025,33.209534654867085,39.312390998908825
+social_sci,Social sciences and humanities,False,science,Natural sciences,Men,Q2,30.7887716645561,28.52541686162183,33.109827367260976
+social_sci,Social sciences and humanities,False,science,Natural sciences,Men,Q3,28.365326412438385,26.564820053496913,30.25820622885836
+social_sci,Social sciences and humanities,False,science,Natural sciences,Men,Q4,27.12007617626837,25.331400608747735,28.918701624976073
+social_sci,Social sciences and humanities,False,science,Natural sciences,Men,Q5,23.251523519990236,21.45948972738331,25.12497806298226
+social_sci,Social sciences and humanities,False,science,Natural sciences,Women,Q1,44.65552739654043,42.621626890928965,46.7570357720232
+social_sci,Social sciences and humanities,False,science,Natural sciences,Women,Q2,40.898957859082444,39.3047361957758,42.5627873727467
+social_sci,Social sciences and humanities,False,science,Natural sciences,Women,Q3,37.9400777218319,36.57495785952228,39.2465611442115
+social_sci,Social sciences and humanities,False,science,Natural sciences,Women,Q4,34.7758387129296,33.38412962913407,36.158379510317836
+social_sci,Social sciences and humanities,False,science,Natural sciences,Women,Q5,31.144335810810425,29.637191226896785,32.70850032391788
+social_sci,Social sciences and humanities,False,language,Language,Men,Q1,20.00391248368021,17.966471959909118,22.251483867673606
+social_sci,Social sciences and humanities,False,language,Language,Men,Q2,24.187910021366754,22.440918874036793,26.06031548005314
+social_sci,Social sciences and humanities,False,language,Language,Men,Q3,28.365326412438385,26.564820053496913,30.25820622885836
+social_sci,Social sciences and humanities,False,language,Language,Men,Q4,33.82885538495557,31.8662597511133,35.87137932277983
+social_sci,Social sciences and humanities,False,language,Language,Men,Q5,42.46929868647244,40.10297823341599,44.84691411582734
+social_sci,Social sciences and humanities,False,language,Language,Women,Q1,33.380767797432945,31.481783300188425,35.37877591246802
+social_sci,Social sciences and humanities,False,language,Language,Women,Q2,34.27328999597083,32.82087843592188,35.76687066014302
+social_sci,Social sciences and humanities,False,language,Language,Women,Q3,37.9400777218319,36.57495785952228,39.2465611442115
+social_sci,Social sciences and humanities,False,language,Language,Women,Q4,42.233715164091336,40.878098048818664,43.57810173076086
+social_sci,Social sciences and humanities,False,language,Language,Women,Q5,50.94958552486835,49.4043240787227,52.443682498753006
+education,Education,False,math,Mathematics,Men,Q1,9.956891535884626,8.277217752499071,11.83558753841931
+education,Education,False,math,Mathematics,Men,Q2,7.45417853067134,6.433354726194236,8.669165094135408
+education,Education,False,math,Mathematics,Men,Q3,6.969219759532383,6.137998529951,7.9185609592666335
+education,Education,False,math,Mathematics,Men,Q4,7.359816264889334,6.516991449933138,8.318748967649702
+education,Education,False,math,Mathematics,Men,Q5,4.858640129450325,4.194895280163107,5.603841460263637
+education,Education,False,math,Mathematics,Women,Q1,9.254153737624604,8.253156484411365,10.361037620878774
+education,Education,False,math,Mathematics,Women,Q2,8.286695557936435,7.548402460642212,9.097282611585257
+education,Education,False,math,Mathematics,Women,Q3,7.55957609927978,6.925738634919896,8.202166322878979
+education,Education,False,math,Mathematics,Women,Q4,6.794868402348901,6.1921188959445495,7.433816692563861
+education,Education,False,math,Mathematics,Women,Q5,4.84834373089079,4.340839486205886,5.423480656185632
+education,Education,False,science,Natural sciences,Men,Q1,8.11267529440969,6.793719805644885,9.653462453008755
+education,Education,False,science,Natural sciences,Men,Q2,7.317100108667253,6.286745044871914,8.472938722991385
+education,Education,False,science,Natural sciences,Men,Q3,6.969219759532383,6.137998529951,7.9185609592666335
+education,Education,False,science,Natural sciences,Men,Q4,6.653264489343086,5.843548241418555,7.551535687791683
+education,Education,False,science,Natural sciences,Men,Q5,5.877491889981207,5.058882840623039,6.816637447691852
+education,Education,False,science,Natural sciences,Women,Q1,8.549997639736151,7.6158086777851866,9.595643075864958
+education,Education,False,science,Natural sciences,Women,Q2,7.907965196133643,7.180013852136498,8.727938249639964
+education,Education,False,science,Natural sciences,Women,Q3,7.55957609927978,6.925738634919896,8.202166322878979
+education,Education,False,science,Natural sciences,Women,Q4,7.800861553849534,7.116434837398423,8.523407993033388
+education,Education,False,science,Natural sciences,Women,Q5,7.244770977061343,6.5096034506501494,8.062858776833469
+education,Education,False,language,Language,Men,Q1,7.55925281463343,6.417208925822996,8.930157632758819
+education,Education,False,language,Language,Men,Q2,6.306825966727421,5.490538001999125,7.23867024779005
+education,Education,False,language,Language,Men,Q3,6.969219759532383,6.137998529951,7.9185609592666335
+education,Education,False,language,Language,Men,Q4,7.553849242505029,6.648735028026333,8.573245730352014
+education,Education,False,language,Language,Men,Q5,7.117806369270721,6.172107074871327,8.188954121215145
+education,Education,False,language,Language,Women,Q1,9.501858399741621,8.482854655310376,10.655785335789345
+education,Education,False,language,Language,Women,Q2,8.558734453486416,7.808753659204255,9.363328235896216
+education,Education,False,language,Language,Women,Q3,7.55957609927978,6.925738634919896,8.202166322878979
+education,Education,False,language,Language,Women,Q4,8.832599895089613,8.140122103318106,9.564918205177616
+education,Education,False,language,Language,Women,Q5,9.485574357630385,8.672752078510761,10.346549939008725
+fine_arts,Fine arts,False,math,Mathematics,Men,Q1,3.600110276070137,2.567009446457388,4.979814120609186
+fine_arts,Fine arts,False,math,Mathematics,Men,Q2,3.179222577994292,2.49534912478548,4.073939741377817
+fine_arts,Fine arts,False,math,Mathematics,Men,Q3,2.391494599245245,1.9249568561293138,2.979136464288432
+fine_arts,Fine arts,False,math,Mathematics,Men,Q4,2.2072092648968282,1.7882354192473697,2.7271135896618697
+fine_arts,Fine arts,False,math,Mathematics,Men,Q5,1.4345532478450898,1.1332573404396764,1.8135470005828873
+fine_arts,Fine arts,False,math,Mathematics,Women,Q1,2.0133525456005024,1.5520964229245686,2.59731735132246
+fine_arts,Fine arts,False,math,Mathematics,Women,Q2,2.109333544478511,1.7461586173651227,2.5453551314284817
+fine_arts,Fine arts,False,math,Mathematics,Women,Q3,2.1009957675510984,1.777014033696224,2.4619888502186735
+fine_arts,Fine arts,False,math,Mathematics,Women,Q4,2.0944890977253277,1.759297419506036,2.4763273028274577
+fine_arts,Fine arts,False,math,Mathematics,Women,Q5,2.0634656328840135,1.7102994267505414,2.4873499917800954
+fine_arts,Fine arts,False,science,Natural sciences,Men,Q1,1.9225524118561328,1.3657363335597927,2.703291966735333
+fine_arts,Fine arts,False,science,Natural sciences,Men,Q2,2.3517262247469564,1.8009930090188304,3.055187674496747
+fine_arts,Fine arts,False,science,Natural sciences,Men,Q3,2.391494599245245,1.9249568561293138,2.979136464288432
+fine_arts,Fine arts,False,science,Natural sciences,Men,Q4,2.3423057475876154,1.8852662692036934,2.8936240707306715
+fine_arts,Fine arts,False,science,Natural sciences,Men,Q5,2.4503540610694126,1.9351173681460474,3.0976936532394395
+fine_arts,Fine arts,False,science,Natural sciences,Women,Q1,2.2255911867230043,1.7298689656760773,2.865658835560757
+fine_arts,Fine arts,False,science,Natural sciences,Women,Q2,2.178890918287612,1.7911184046145396,2.662937418140988
+fine_arts,Fine arts,False,science,Natural sciences,Women,Q3,2.1009957675510984,1.777014033696224,2.4619888502186735
+fine_arts,Fine arts,False,science,Natural sciences,Women,Q4,2.0866085648220802,1.7541555112147527,2.4741804558367204
+fine_arts,Fine arts,False,science,Natural sciences,Women,Q5,2.2019984263962322,1.8217420840694387,2.660582714755816
+fine_arts,Fine arts,False,language,Language,Men,Q1,1.6989901062521997,1.2223871159482842,2.368758428907454
+fine_arts,Fine arts,False,language,Language,Men,Q2,1.952887452138761,1.5340428241921786,2.499639167486652
+fine_arts,Fine arts,False,language,Language,Men,Q3,2.391494599245245,1.9249568561293138,2.979136464288432
+fine_arts,Fine arts,False,language,Language,Men,Q4,3.02891703104909,2.461985464047823,3.7244128673329455
+fine_arts,Fine arts,False,language,Language,Men,Q5,3.7658021080050563,3.017564600237168,4.680905095238376
+fine_arts,Fine arts,False,language,Language,Women,Q1,2.053845420585905,1.5782515918984958,2.674904445332405
+fine_arts,Fine arts,False,language,Language,Women,Q2,1.9721956917022216,1.6231765069464141,2.3909796015909643
+fine_arts,Fine arts,False,language,Language,Women,Q3,2.1009957675510984,1.777014033696224,2.4619888502186735
+fine_arts,Fine arts,False,language,Language,Women,Q4,2.7802172845153414,2.3960719670661623,3.227573834566406
+fine_arts,Fine arts,False,language,Language,Women,Q5,3.000779531129396,2.5508874360273186,3.506708044539993

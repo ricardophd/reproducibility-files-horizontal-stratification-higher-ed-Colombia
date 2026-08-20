@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the article."
+title: >-
+  Gender, Achievement, and Horizontal Stratification in Higher Education:
+  Field-Specific Evidence from Large-Scale National Assessments in Colombia
+  (reproducibility files)
+abstract: >-
+  De-identified data, analysis code, and complete output reproducing the
+  field-specific and selection-weighted analyses of gender differences in
+  field-of-study entry in Colombian higher education.
+type: software
+authors:
+  - family-names: "Gómez"
+    given-names: "Ricardo L."
+    email: "rleon.gomez@udea.edu.co"
+    affiliation: "College of Education, University of Antioquia, Medellín, Colombia"
+  - family-names: "Suárez-Mesa"
+    given-names: "Ana María"
+    affiliation: "College of Education, University of Antioquia, Medellín, Colombia"
+contact:
+  - family-names: "Gómez"
+    given-names: "Ricardo L."
+    email: "rleon.gomez@udea.edu.co"
+keywords:
+  - horizontal stratification
+  - field-of-study choice
+  - gender inequality
+  - higher education
+  - Colombia
+license: MIT
+version: "1.0.0"
+date-released: "2026-08-19"

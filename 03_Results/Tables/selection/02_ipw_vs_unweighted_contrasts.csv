@@ -1,0 +1,121 @@
+field_id,field_label,subject,subject_label,quintile,diff_pp,lo_pp,hi_pp,pr_women_higher,pr_rope,spec
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q1,-11.47824444209144,-13.94743353547032,-9.117228959580881,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q2,-15.390691267452269,-17.451000884796148,-13.399754625003352,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q3,-17.41338961986449,-19.244730785493473,-15.637453040539246,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q4,-17.702674334371544,-19.599376404782173,-15.863587665019333,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q5,-20.648290434032152,-23.035309869140455,-18.15213507152983,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q1,-14.732277191532972,-17.318566715320195,-12.178488912983115,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q2,-17.495306254196937,-19.605428501254362,-15.386948947969604,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q3,-17.41338961986449,-19.244730785493473,-15.637453040539246,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q4,-19.79306846796616,-21.647830033681213,-17.913050089127378,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q5,-21.91241037919493,-24.18661467400835,-19.574096484626633,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",language,Language,Q1,-22.642526020612884,-25.6448102041378,-19.684526816004265,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",language,Language,Q2,-19.48075312698505,-21.547044601442373,-17.457894488591304,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",language,Language,Q3,-17.41338961986449,-19.244730785493473,-15.637453040539246,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",language,Language,Q4,-15.1084104654742,-16.818442117741064,-13.462989887684767,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",language,Language,Q5,-13.732871440250888,-15.429315427836709,-12.117421815914978,0.0,0.0,unweighted
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q1,-11.328375975416916,-12.847280074914599,-9.804408909934411,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q2,-15.046298203538006,-16.62150393451332,-13.531772286785776,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q3,-17.650940817825813,-19.22271969204779,-16.11151305897107,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q4,-18.486977054085195,-20.256202083281778,-16.73548153609325,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q5,-22.14327034100484,-24.625873263920393,-19.597866817364686,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q1,-13.449019091030735,-15.10170563094132,-11.834240631631415,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q2,-17.024087700921744,-18.634978934745444,-15.404538296744757,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q3,-17.650940817825813,-19.22271969204779,-16.11151305897107,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q4,-18.945715576762563,-20.69216520840432,-17.2319184498098,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q5,-21.474836701177548,-23.824838646141693,-19.134442348290058,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",language,Language,Q1,-23.419106919404104,-25.505970842874497,-21.387379241913848,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",language,Language,Q2,-19.35797362416921,-21.05227069889174,-17.710143354709412,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",language,Language,Q3,-17.650940817825813,-19.22271969204779,-16.11151305897107,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",language,Language,Q4,-15.308856757069723,-16.874180477513335,-13.79354836914916,0.0,0.0,IPW
+engineering,"Engineering, architecture and urbanism",language,Language,Q5,-14.01535839808323,-15.684709814495083,-12.421300447582405,0.0,0.0,IPW
+health,Health sciences,math,Mathematics,Q1,3.8537460006883717,2.5855984608944005,5.055363396390384,1.0,0.0,unweighted
+health,Health sciences,math,Mathematics,Q2,4.423866409904893,3.5703529195332457,5.2657035091195254,1.0,0.0,unweighted
+health,Health sciences,math,Mathematics,Q3,4.816881119377606,4.100470322804535,5.522043863934336,1.0,0.0,unweighted
+health,Health sciences,math,Mathematics,Q4,5.169745681079202,4.48207903579456,5.867491326594408,1.0,0.0,unweighted
+health,Health sciences,math,Mathematics,Q5,5.459650447210839,4.694191184118176,6.259649815712763,1.0,0.0,unweighted
+health,Health sciences,science,Natural sciences,Q1,3.4342522389496652,2.4488925591025703,4.437015213127118,1.0,0.0,unweighted
+health,Health sciences,science,Natural sciences,Q2,4.751431646817548,3.9588015005526436,5.579410418706634,1.0,0.0,unweighted
+health,Health sciences,science,Natural sciences,Q3,4.816881119377606,4.100470322804535,5.522043863934336,1.0,0.0,unweighted
+health,Health sciences,science,Natural sciences,Q4,5.5287505567517155,4.721792569857021,6.336504154048662,1.0,0.0,unweighted
+health,Health sciences,science,Natural sciences,Q5,6.516121307225085,5.352369909032051,7.72734950334583,1.0,0.0,unweighted
+health,Health sciences,language,Language,Q1,5.118331561741823,4.144070894271365,6.152243794110147,1.0,0.0,unweighted
+health,Health sciences,language,Language,Q2,4.805618466676744,4.014110826509102,5.6102178377963465,1.0,0.0,unweighted
+health,Health sciences,language,Language,Q3,4.816881119377606,4.100470322804535,5.522043863934336,1.0,0.0,unweighted
+health,Health sciences,language,Language,Q4,4.085252202277538,3.3822143766109507,4.767810709605754,1.0,0.0,unweighted
+health,Health sciences,language,Language,Q5,3.1607846692194546,2.312610104146912,3.940195029606202,1.0,0.0,unweighted
+health,Health sciences,math,Mathematics,Q1,5.205737034910924,4.137248059734263,6.290537021041966,1.0,0.0,IPW
+health,Health sciences,math,Mathematics,Q2,5.285923303173917,4.422255893973881,6.183577461487325,1.0,0.0,IPW
+health,Health sciences,math,Mathematics,Q3,5.77578821408489,4.938752863440059,6.605051369617884,1.0,0.0,IPW
+health,Health sciences,math,Mathematics,Q4,6.203493538227047,5.373770910131884,7.066655125848163,1.0,0.0,IPW
+health,Health sciences,math,Mathematics,Q5,6.549491578286491,5.519229349144808,7.649237201714085,1.0,0.0,IPW
+health,Health sciences,science,Natural sciences,Q1,3.484687976077393,2.5859159277245203,4.382883487270468,1.0,0.0,IPW
+health,Health sciences,science,Natural sciences,Q2,5.7121154954378275,4.86268247999473,6.604796801609285,1.0,0.0,IPW
+health,Health sciences,science,Natural sciences,Q3,5.77578821408489,4.938752863440059,6.605051369617884,1.0,0.0,IPW
+health,Health sciences,science,Natural sciences,Q4,6.347470200507477,5.388514292265959,7.336983532601978,1.0,0.0,IPW
+health,Health sciences,science,Natural sciences,Q5,7.681844207245786,6.1892639641921114,9.243489933304112,1.0,0.0,IPW
+health,Health sciences,language,Language,Q1,6.29795565726787,5.424619350566998,7.222397862240852,1.0,0.0,IPW
+health,Health sciences,language,Language,Q2,5.485163578806278,4.596345556894125,6.374734762837646,1.0,0.0,IPW
+health,Health sciences,language,Language,Q3,5.77578821408489,4.938752863440059,6.605051369617884,1.0,0.0,IPW
+health,Health sciences,language,Language,Q4,4.9952077204238154,4.147536640760232,5.838264271068024,1.0,0.0,IPW
+health,Health sciences,language,Language,Q5,4.1118514195066025,3.041008712848285,5.110437992629338,1.0,0.0,IPW
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q1,-0.29720605085886825,-0.9203213363121644,0.16224243355870224,0.107375,0.985125,unweighted
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q2,-0.08740703096433376,-0.5034968816664925,0.24018927714631336,0.314875,1.0,unweighted
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q3,0.005641584728496678,-0.3150002441566091,0.28537052864757684,0.519,1.0,unweighted
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q4,0.0025876193735685678,-0.3500122183973735,0.31634778327828206,0.506625,1.0,unweighted
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q5,0.069843388446569,-0.49324072874449054,0.5966985802211042,0.60175,0.9995,unweighted
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q1,-0.1330415755541022,-0.4426032931742567,0.10569650866676056,0.140125,1.0,unweighted
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q2,0.026418213388939432,-0.29932751618860676,0.3080636623726479,0.5655,1.0,unweighted
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q3,0.005641584728496678,-0.3150002441566091,0.28537052864757684,0.519,1.0,unweighted
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q4,0.054919032120606406,-0.27390545618906875,0.36368883180741246,0.632125,1.0,unweighted
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q5,-0.06473978963611321,-0.7815569078274954,0.6078707372224449,0.42525,0.992375,unweighted
+math_natsci,Mathematics and natural sciences,language,Language,Q1,0.009145765156069654,-0.4494246603476503,0.44361672666759394,0.51725,1.0,unweighted
+math_natsci,Mathematics and natural sciences,language,Language,Q2,0.15196245908201972,-0.17659468277045035,0.45653462075069035,0.825625,1.0,unweighted
+math_natsci,Mathematics and natural sciences,language,Language,Q3,0.005641584728496678,-0.3150002441566091,0.28537052864757684,0.519,1.0,unweighted
+math_natsci,Mathematics and natural sciences,language,Language,Q4,0.10555221134951254,-0.2140650029256323,0.38905612603568784,0.755625,1.0,unweighted
+math_natsci,Mathematics and natural sciences,language,Language,Q5,0.04549185836268234,-0.3243517337503914,0.3635098577540799,0.603125,1.0,unweighted
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q1,-0.34659393637347213,-0.7002379423819383,-0.05920426968642004,0.0085,0.999375,IPW
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q2,-0.07192942582600081,-0.3581672326255359,0.18509267350397815,0.29625,1.0,IPW
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q3,-0.013505410159745344,-0.2698562585504672,0.22277921853780877,0.454625,1.0,IPW
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q4,0.13266435392724868,-0.16518327658753346,0.43362724416068654,0.821625,1.0,IPW
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q5,0.1088191807273502,-0.3745188506865304,0.6158883923602685,0.674375,0.999375,IPW
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q1,-0.2189554791896146,-0.44455674977575593,-0.03591404980189716,0.009625,1.0,IPW
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q2,0.07635460397902556,-0.14885601914359559,0.30816139327339576,0.7525,1.0,IPW
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q3,-0.013505410159745344,-0.2698562585504672,0.22277921853780877,0.454625,1.0,IPW
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q4,-0.02401721417855081,-0.3383113873183724,0.2794110037711552,0.437625,1.0,IPW
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q5,-0.1707659609737006,-0.8667490455835347,0.5203444995380148,0.311375,0.9875,IPW
+math_natsci,Mathematics and natural sciences,language,Language,Q1,-0.13602968815167718,-0.4251094589880944,0.1299250290870738,0.15,1.0,IPW
+math_natsci,Mathematics and natural sciences,language,Language,Q2,0.0921261818766915,-0.15932108140909415,0.339846378084414,0.766875,1.0,IPW
+math_natsci,Mathematics and natural sciences,language,Language,Q3,-0.013505410159745344,-0.2698562585504672,0.22277921853780877,0.454625,1.0,IPW
+math_natsci,Mathematics and natural sciences,language,Language,Q4,0.10550121718836464,-0.15192389455240793,0.35511868905007665,0.798,1.0,IPW
+math_natsci,Mathematics and natural sciences,language,Language,Q5,0.015756917948144857,-0.2995454740990796,0.29663806216025884,0.539625,1.0,IPW
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q1,-0.5815986700567707,-1.2294800098363177,-0.08625862454344904,0.010125,0.9075,unweighted
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q2,-0.4166302988213468,-0.9568903892784555,0.024105529954715432,0.032125,0.982375,unweighted
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q3,-0.4730918859690407,-0.9228616239977323,-0.09197494074766624,0.008,0.988625,unweighted
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q4,-0.3974254105059507,-0.8567252200567452,0.0010028903158101504,0.0255,0.9945,unweighted
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q5,-0.06822671078127798,-0.443890227357611,0.28441343758222354,0.349875,1.0,unweighted
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q1,-0.39426594507931867,-0.9289935261437396,0.03511057076102299,0.037625,0.9855,unweighted
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q2,-0.43810880280583653,-0.8867631092666661,-0.06574054152434083,0.01075,0.9905,unweighted
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q3,-0.4730918859690407,-0.9228616239977323,-0.09197494074766624,0.008,0.988625,unweighted
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q4,-0.18162591656954216,-0.613317081231936,0.21547770616120568,0.1865,0.999625,unweighted
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q5,-0.1625540700754086,-0.7083571981592114,0.3480184777317423,0.26325,0.997625,unweighted
+agronomy,Agronomy and veterinary sciences,language,Language,Q1,-0.4454008004408918,-1.1570159441994488,0.16716359402460515,0.078375,0.94275,unweighted
+agronomy,Agronomy and veterinary sciences,language,Language,Q2,-0.26133150331746563,-0.7085617548445388,0.13667235890530224,0.098625,0.999375,unweighted
+agronomy,Agronomy and veterinary sciences,language,Language,Q3,-0.4730918859690407,-0.9228616239977323,-0.09197494074766624,0.008,0.988625,unweighted
+agronomy,Agronomy and veterinary sciences,language,Language,Q4,-0.25647902811441764,-0.6655724217322706,0.10141177812423705,0.08,0.999375,unweighted
+agronomy,Agronomy and veterinary sciences,language,Language,Q5,0.09410848109294381,-0.26376786721115464,0.4107820565080229,0.71225,1.0,unweighted
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q1,-0.6576948847135136,-1.0219018257589059,-0.35673998019164926,0.0,0.968,IPW
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q2,-0.31389055061131504,-0.6389773572660877,-0.025564515933080765,0.017125,1.0,IPW
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q3,-0.4507350508890882,-0.7826341057285419,-0.1577576451112038,0.001125,0.999125,IPW
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q4,-0.36699332300744886,-0.7231977464878134,-0.04266312195144192,0.01525,0.999875,IPW
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q5,-0.1343907657549241,-0.4692809503267229,0.18650446695607978,0.2,1.0,IPW
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q1,-0.1321758860622932,-0.38482446573401846,0.0986771700935818,0.13,1.0,IPW
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q2,-0.44781008308865927,-0.7441523759984511,-0.18254332402461507,0.000375,0.999625,IPW
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q3,-0.4507350508890882,-0.7826341057285419,-0.1577576451112038,0.001125,0.999125,IPW
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q4,-0.1729903756974548,-0.5122160306760816,0.15012293392527692,0.144625,1.0,IPW
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q5,-0.12385520873136906,-0.5722386874735879,0.31584874186816264,0.284,0.999875,IPW
+agronomy,Agronomy and veterinary sciences,language,Language,Q1,-0.6168284122043403,-1.039677755957872,-0.25302039317896924,0.000375,0.964125,IPW
+agronomy,Agronomy and veterinary sciences,language,Language,Q2,-0.3310346824886617,-0.6397920243262029,-0.05236999542799467,0.01,1.0,IPW
+agronomy,Agronomy and veterinary sciences,language,Language,Q3,-0.4507350508890882,-0.7826341057285419,-0.1577576451112038,0.001125,0.999125,IPW
+agronomy,Agronomy and veterinary sciences,language,Language,Q4,-0.2669798869273287,-0.5928444092312841,0.028436032911931877,0.03825,1.0,IPW
+agronomy,Agronomy and veterinary sciences,language,Language,Q5,0.019302654162288088,-0.2957905260762768,0.30675961372381627,0.5485,1.0,IPW

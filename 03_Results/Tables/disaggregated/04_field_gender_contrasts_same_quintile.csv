@@ -1,0 +1,121 @@
+field_id,field_label,subject,subject_label,quintile,diff_pp,lo_pp,hi_pp,pr_women_higher,pr_rope,is_stem
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q1,-11.47824444209144,-13.94743353547032,-9.117228959580881,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q2,-15.390691267452269,-17.451000884796148,-13.399754625003352,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q3,-17.41338961986449,-19.244730785493473,-15.637453040539246,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q4,-17.702674334371544,-19.599376404782173,-15.863587665019333,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",math,Mathematics,Q5,-20.648290434032152,-23.035309869140455,-18.15213507152983,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q1,-14.732277191532972,-17.318566715320195,-12.178488912983115,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q2,-17.495306254196937,-19.605428501254362,-15.386948947969604,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q3,-17.41338961986449,-19.244730785493473,-15.637453040539246,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q4,-19.79306846796616,-21.647830033681213,-17.913050089127378,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",science,Natural sciences,Q5,-21.91241037919493,-24.18661467400835,-19.574096484626633,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Q1,-22.642526020612884,-25.6448102041378,-19.684526816004265,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Q2,-19.48075312698505,-21.547044601442373,-17.457894488591304,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Q3,-17.41338961986449,-19.244730785493473,-15.637453040539246,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Q4,-15.1084104654742,-16.818442117741064,-13.462989887684767,0.0,0.0,True
+engineering,"Engineering, architecture and urbanism",language,Language,Q5,-13.732871440250888,-15.429315427836709,-12.117421815914978,0.0,0.0,True
+health,Health sciences,math,Mathematics,Q1,3.8537460006883717,2.5855984608944005,5.055363396390384,1.0,0.0,True
+health,Health sciences,math,Mathematics,Q2,4.423866409904893,3.5703529195332457,5.2657035091195254,1.0,0.0,True
+health,Health sciences,math,Mathematics,Q3,4.816881119377606,4.100470322804535,5.522043863934336,1.0,0.0,True
+health,Health sciences,math,Mathematics,Q4,5.169745681079202,4.48207903579456,5.867491326594408,1.0,0.0,True
+health,Health sciences,math,Mathematics,Q5,5.459650447210839,4.694191184118176,6.259649815712763,1.0,0.0,True
+health,Health sciences,science,Natural sciences,Q1,3.4342522389496652,2.4488925591025703,4.437015213127118,1.0,0.0,True
+health,Health sciences,science,Natural sciences,Q2,4.751431646817548,3.9588015005526436,5.579410418706634,1.0,0.0,True
+health,Health sciences,science,Natural sciences,Q3,4.816881119377606,4.100470322804535,5.522043863934336,1.0,0.0,True
+health,Health sciences,science,Natural sciences,Q4,5.5287505567517155,4.721792569857021,6.336504154048662,1.0,0.0,True
+health,Health sciences,science,Natural sciences,Q5,6.516121307225085,5.352369909032051,7.72734950334583,1.0,0.0,True
+health,Health sciences,language,Language,Q1,5.118331561741823,4.144070894271365,6.152243794110147,1.0,0.0,True
+health,Health sciences,language,Language,Q2,4.805618466676744,4.014110826509102,5.6102178377963465,1.0,0.0,True
+health,Health sciences,language,Language,Q3,4.816881119377606,4.100470322804535,5.522043863934336,1.0,0.0,True
+health,Health sciences,language,Language,Q4,4.085252202277538,3.3822143766109507,4.767810709605754,1.0,0.0,True
+health,Health sciences,language,Language,Q5,3.1607846692194546,2.312610104146912,3.940195029606202,1.0,0.0,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q1,-0.29720605085886825,-0.9203213363121644,0.16224243355870224,0.107375,0.985125,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q2,-0.08740703096433376,-0.5034968816664925,0.24018927714631336,0.314875,1.0,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q3,0.005641584728496678,-0.3150002441566091,0.28537052864757684,0.519,1.0,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q4,0.0025876193735685678,-0.3500122183973735,0.31634778327828206,0.506625,1.0,True
+math_natsci,Mathematics and natural sciences,math,Mathematics,Q5,0.069843388446569,-0.49324072874449054,0.5966985802211042,0.60175,0.9995,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q1,-0.1330415755541022,-0.4426032931742567,0.10569650866676056,0.140125,1.0,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q2,0.026418213388939432,-0.29932751618860676,0.3080636623726479,0.5655,1.0,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q3,0.005641584728496678,-0.3150002441566091,0.28537052864757684,0.519,1.0,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q4,0.054919032120606406,-0.27390545618906875,0.36368883180741246,0.632125,1.0,True
+math_natsci,Mathematics and natural sciences,science,Natural sciences,Q5,-0.06473978963611321,-0.7815569078274954,0.6078707372224449,0.42525,0.992375,True
+math_natsci,Mathematics and natural sciences,language,Language,Q1,0.009145765156069654,-0.4494246603476503,0.44361672666759394,0.51725,1.0,True
+math_natsci,Mathematics and natural sciences,language,Language,Q2,0.15196245908201972,-0.17659468277045035,0.45653462075069035,0.825625,1.0,True
+math_natsci,Mathematics and natural sciences,language,Language,Q3,0.005641584728496678,-0.3150002441566091,0.28537052864757684,0.519,1.0,True
+math_natsci,Mathematics and natural sciences,language,Language,Q4,0.10555221134951254,-0.2140650029256323,0.38905612603568784,0.755625,1.0,True
+math_natsci,Mathematics and natural sciences,language,Language,Q5,0.04549185836268234,-0.3243517337503914,0.3635098577540799,0.603125,1.0,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q1,-0.5815986700567707,-1.2294800098363177,-0.08625862454344904,0.010125,0.9075,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q2,-0.4166302988213468,-0.9568903892784555,0.024105529954715432,0.032125,0.982375,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q3,-0.4730918859690407,-0.9228616239977323,-0.09197494074766624,0.008,0.988625,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q4,-0.3974254105059507,-0.8567252200567452,0.0010028903158101504,0.0255,0.9945,True
+agronomy,Agronomy and veterinary sciences,math,Mathematics,Q5,-0.06822671078127798,-0.443890227357611,0.28441343758222354,0.349875,1.0,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q1,-0.39426594507931867,-0.9289935261437396,0.03511057076102299,0.037625,0.9855,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q2,-0.43810880280583653,-0.8867631092666661,-0.06574054152434083,0.01075,0.9905,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q3,-0.4730918859690407,-0.9228616239977323,-0.09197494074766624,0.008,0.988625,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q4,-0.18162591656954216,-0.613317081231936,0.21547770616120568,0.1865,0.999625,True
+agronomy,Agronomy and veterinary sciences,science,Natural sciences,Q5,-0.1625540700754086,-0.7083571981592114,0.3480184777317423,0.26325,0.997625,True
+agronomy,Agronomy and veterinary sciences,language,Language,Q1,-0.4454008004408918,-1.1570159441994488,0.16716359402460515,0.078375,0.94275,True
+agronomy,Agronomy and veterinary sciences,language,Language,Q2,-0.26133150331746563,-0.7085617548445388,0.13667235890530224,0.098625,0.999375,True
+agronomy,Agronomy and veterinary sciences,language,Language,Q3,-0.4730918859690407,-0.9228616239977323,-0.09197494074766624,0.008,0.988625,True
+agronomy,Agronomy and veterinary sciences,language,Language,Q4,-0.25647902811441764,-0.6655724217322706,0.10141177812423705,0.08,0.999375,True
+agronomy,Agronomy and veterinary sciences,language,Language,Q5,0.09410848109294381,-0.26376786721115464,0.4107820565080229,0.71225,1.0,True
+economics,"Economics, business and accounting",math,Mathematics,Q1,0.40672274316659873,-2.4600741525842738,3.1911030868829524,0.60625,0.485375,False
+economics,"Economics, business and accounting",math,Mathematics,Q2,1.2226863979916514,-1.0464404520997266,3.423326025264288,0.855875,0.393,False
+economics,"Economics, business and accounting",math,Mathematics,Q3,2.3457473297253006,0.4194466898648466,4.175520290772482,0.991875,0.082875,False
+economics,"Economics, business and accounting",math,Mathematics,Q4,2.6319949378749956,0.6511630015890665,4.5690304249789895,0.995875,0.052,False
+economics,"Economics, business and accounting",math,Mathematics,Q5,4.186123185123661,2.035104340603516,6.426093196360086,0.999875,0.00225,False
+economics,"Economics, business and accounting",science,Natural sciences,Q1,1.2053595355024482,-1.741101193381618,4.1685286585523205,0.791,0.37575,False
+economics,"Economics, business and accounting",science,Natural sciences,Q2,1.5518187394167855,-0.71205221807535,3.8119914962646275,0.903125,0.30975,False
+economics,"Economics, business and accounting",science,Natural sciences,Q3,2.3457473297253006,0.4194466898648466,4.175520290772482,0.991875,0.082875,False
+economics,"Economics, business and accounting",science,Natural sciences,Q4,4.3178537495966385,2.4813688010351957,6.138404805148327,1.0,0.00025,False
+economics,"Economics, business and accounting",science,Natural sciences,Q5,4.609141583607512,2.8000170861376126,6.454307606607809,1.0,0.0,False
+economics,"Economics, business and accounting",language,Language,Q1,0.7012564042852026,-2.3053624135219253,3.6126501178096007,0.679375,0.451375,False
+economics,"Economics, business and accounting",language,Language,Q2,1.4700204859797923,-0.6742331052284095,3.569582221183926,0.912625,0.31525,False
+economics,"Economics, business and accounting",language,Language,Q3,2.3457473297253006,0.4194466898648466,4.175520290772482,0.991875,0.082875,False
+economics,"Economics, business and accounting",language,Language,Q4,-0.5380785705029312,-2.4025235119777033,1.2942945330920528,0.279125,0.639125,False
+economics,"Economics, business and accounting",language,Language,Q5,-2.226377157694612,-4.1252041571202565,-0.43922447194040726,0.007125,0.09025,False
+social_sci,Social sciences and humanities,math,Mathematics,Q1,8.17810252951725,4.229540979858622,12.086934201423391,1.0,0.000125,False
+social_sci,Social sciences and humanities,math,Mathematics,Q2,8.629601423519542,5.753266940923508,11.396646958785274,1.0,0.0,False
+social_sci,Social sciences and humanities,math,Mathematics,Q3,9.569481379688078,7.390192519810758,11.680224560388911,1.0,0.0,False
+social_sci,Social sciences and humanities,math,Mathematics,Q4,10.058413334873478,8.054365535555641,12.017759874813327,1.0,0.0,False
+social_sci,Social sciences and humanities,math,Mathematics,Q5,9.163127998802267,7.447631420897737,10.902256813541882,1.0,0.0,False
+social_sci,Social sciences and humanities,science,Natural sciences,Q1,8.450455826408657,4.885593319536308,12.059455972227642,1.0,0.0,False
+social_sci,Social sciences and humanities,science,Natural sciences,Q2,10.11674130603116,7.471104862315111,12.788084967944982,1.0,0.0,False
+social_sci,Social sciences and humanities,science,Natural sciences,Q3,9.569481379688078,7.390192519810758,11.680224560388911,1.0,0.0,False
+social_sci,Social sciences and humanities,science,Natural sciences,Q4,7.662174402758179,5.511899593847745,9.790801205535232,1.0,0.0,False
+social_sci,Social sciences and humanities,science,Natural sciences,Q5,7.888489743044406,5.530650438604421,10.248857328731338,1.0,0.0,False
+social_sci,Social sciences and humanities,language,Language,Q1,13.35764546147346,10.492937562848185,16.15328773742684,1.0,0.0,False
+social_sci,Social sciences and humanities,language,Language,Q2,10.083963983711865,7.7811025116129695,12.294810937350453,1.0,0.0,False
+social_sci,Social sciences and humanities,language,Language,Q3,9.569481379688078,7.390192519810758,11.680224560388911,1.0,0.0,False
+social_sci,Social sciences and humanities,language,Language,Q4,8.405293125516458,6.0681554567897065,10.678918047260739,1.0,0.0,False
+social_sci,Social sciences and humanities,language,Language,Q5,8.502826553940663,5.7366283116057675,11.141656354841352,1.0,0.0,False
+education,Education,math,Mathematics,Q1,-0.6907289916074248,-2.7914306063058043,1.2258821403391185,0.25125,0.573375,False
+education,Education,math,Mathematics,Q2,0.8335892126394233,-0.5099836980264628,2.0884836756014358,0.8885,0.598625,False
+education,Education,math,Mathematics,Q3,0.5867614323315617,-0.4600344064231967,1.562329761041781,0.86375,0.791,False
+education,Education,math,Mathematics,Q4,-0.5696856601191992,-1.6306090425941846,0.4404385839292756,0.137375,0.79675,False
+education,Education,math,Mathematics,Q5,-0.014164921001926303,-0.872060711650656,0.8310564316034713,0.48675,0.979375,False
+education,Education,science,Natural sciences,Q1,0.44553366275773765,-1.272906656462016,2.0821803658135254,0.69675,0.696,False
+education,Education,science,Natural sciences,Q2,0.5938507260159807,-0.6892877414041483,1.8214534128438282,0.819125,0.7295,False
+education,Education,science,Natural sciences,Q3,0.5867614323315617,-0.4600344064231967,1.562329761041781,0.86375,0.791,False
+education,Education,science,Natural sciences,Q4,1.1490544176308237,0.106235431816086,2.1615347418465976,0.983625,0.390375,False
+education,Education,science,Natural sciences,Q5,1.36247722904897,0.2287761943757222,2.499904248968694,0.990375,0.261,False
+education,Education,language,Language,Q1,1.9350501471203299,0.2765334892968676,3.4999307301535687,0.99025,0.125625,False
+education,Education,language,Language,Q2,2.249939955634936,1.127889393620651,3.322660856025749,1.0,0.014375,False
+education,Education,language,Language,Q3,0.5867614323315617,-0.4600344064231967,1.562329761041781,0.86375,0.791,False
+education,Education,language,Language,Q4,1.2842422734784384,0.12439632139779738,2.3692357087718503,0.984625,0.31225,False
+education,Education,language,Language,Q5,2.3758039551268104,1.0676250475262634,3.568063235138615,0.999625,0.02075,False
+fine_arts,Fine arts,math,Mathematics,Q1,-1.580981656902207,-2.98542225490118,-0.4457434756335449,0.00225,0.17375,False
+fine_arts,Fine arts,math,Mathematics,Q2,-1.0628714577356262,-2.0133188086941503,-0.27441718650919383,0.00425,0.44025,False
+fine_arts,Fine arts,math,Mathematics,Q3,-0.2934339533162892,-0.9197139009521462,0.26571280881300074,0.16025,0.984375,False
+fine_arts,Fine arts,math,Mathematics,Q4,-0.11525263564785021,-0.7011327596444187,0.423792924646774,0.33825,0.998625,False
+fine_arts,Fine arts,math,Mathematics,Q5,0.623887362776982,0.14267287117181285,1.128324205765442,0.993375,0.93,False
+fine_arts,Fine arts,science,Natural sciences,Q1,0.302499400560401,-0.5658696865711152,1.1232623647087188,0.761875,0.951125,False
+fine_arts,Fine arts,science,Natural sciences,Q2,-0.17270054381952563,-0.9197951644296428,0.5177097331421727,0.317,0.98275,False
+fine_arts,Fine arts,science,Natural sciences,Q3,-0.2934339533162892,-0.9197139009521462,0.26571280881300074,0.16025,0.984375,False
+fine_arts,Fine arts,science,Natural sciences,Q4,-0.25347464998630753,-0.8699763595216369,0.30875421459075614,0.192875,0.990375,False
+fine_arts,Fine arts,science,Natural sciences,Q5,-0.2507485584805146,-0.9681712513576484,0.42476341494901876,0.234875,0.978625,False
+fine_arts,Fine arts,language,Language,Q1,0.34961632398344067,-0.42842898201029467,1.1055582589832564,0.827375,0.9545,False
+fine_arts,Fine arts,language,Language,Q2,0.015650109802502372,-0.6020643952293453,0.585133008513133,0.5195,0.99875,False
+fine_arts,Fine arts,language,Language,Q3,-0.2934339533162892,-0.9197139009521462,0.26571280881300074,0.16025,0.984375,False
+fine_arts,Fine arts,language,Language,Q4,-0.25015223821145494,-1.0085522109355385,0.4352216533232404,0.23875,0.973625,False
+fine_arts,Fine arts,language,Language,Q5,-0.7563073178086589,-1.7478106273584493,0.0895806102092582,0.04125,0.69675,False
