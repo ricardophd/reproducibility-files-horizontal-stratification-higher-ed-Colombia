@@ -17,3 +17,8 @@ Thumbs.db
 # Manuscript and submission files are kept out of this repository
 *.docx
 *.bib
+
+# Reporting checklists are part of the record and are tracked
+!05_Reporting_checklists/
+!05_Reporting_checklists/*.docx
+!05_Reporting_checklists/*.pdf

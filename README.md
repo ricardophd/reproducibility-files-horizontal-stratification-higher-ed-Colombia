@@ -251,6 +251,13 @@ reweighted to that cohort.
 
 ---
 
+## Reporting checklists
+
+`05_Reporting_checklists/` holds the completed STROBE checklist for
+cross-sectional studies and the completed SAGER checklist for the reporting of
+sex and gender information, each provided in Word and PDF. Locations are given
+as section names, since the article has no page numbers.
+
 ## How to cite
 
 Gómez, R. L., & Suárez-Mesa, A. M. (2026). *Gender, achievement, and

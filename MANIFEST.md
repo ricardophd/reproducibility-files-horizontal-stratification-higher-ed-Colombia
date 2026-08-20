@@ -63,3 +63,7 @@ All values reported in the article were regenerated from this bundle and
 matched to within Monte Carlo error (maximum absolute discrepancy 0.004
 percentage points across twelve checked quantities). Run the three Python
 scripts listed in README.md to repeat the check.
+| `05_Reporting_checklists/STROBE_checklist_cross_sectional.docx` | 40 | Completed STROBE checklist, 22 items, cross-sectional studies |
+| `05_Reporting_checklists/STROBE_checklist_cross_sectional.pdf` | 88 | Same checklist as PDF |
+| `05_Reporting_checklists/SAGER_checklist.docx` | 38 | Completed SAGER checklist for sex and gender reporting |
+| `05_Reporting_checklists/SAGER_checklist.pdf` | 46 | Same checklist as PDF |
