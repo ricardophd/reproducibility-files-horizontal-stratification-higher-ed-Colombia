@@ -8,11 +8,56 @@ College of Education, University of Antioquia, Medellín, Colombia 050013
 
 This repository contains the de-identified data, analysis code, and complete
 output required to reproduce every result reported in the article. No external
-data download, registration, or permission is required.
+data download, registration, or permission is required for the version 1 analyses or for scripts 05-08. Scripts 00, 09 and 10 need the Icfes source files.
 
 ---
 
-## Quick start
+## Version 2 (revision after peer review, November 2026)
+
+Version 2 of the article studies the field of study of **students who took the
+higher education exit assessment (Saber Pro) in 2022**. The files described
+further below reproduce version 1 and are kept for the record.
+
+**Correction.** The Saber Pro 2022-2 source file lists 2,735 records twice.
+Version 1 kept both copies for linked students, so its analytic file has
+126,366 rows for 124,342 students. Use the files ending in `_dedup.csv`.
+Saber Pro takers may not yet have graduated (institutions may register students
+with at least 75 percent of credits), so "degree completion", used below for
+version 1, is not accurate.
+
+| Script (in `02_Code/Python/`) | Purpose | Needs raw files |
+|---|---|---|
+| `00_sample_flow.py` | De-duplicated sample, denominators, flow counts | yes |
+| `multinomial.py` | Multinomial model shared by 05-07 | |
+| `05_fit_multinomial.py` | NUTS fit, with and without socioeconomic level | no |
+| `06_revision_estimates.py` | Average marginal effects, equivalence, offsets, calibration | no |
+| `07_sensitivity.py` | Laplace, priors, repeated records, weighting, tipping point | no |
+| `08_revision_figures.py` | Sample-flow, difference, and risk-ratio figures | no |
+| `09_extract_extended.py` | School, institution, department, age, continuous scores | yes |
+| `10_extended_sensitivity.py` | Covariates, splines, clustering, fixed effects | yes (via 09) |
+
+```bash
+pip install -r 02_Code/Python/requirements.txt
+python 02_Code/Python/05_fit_multinomial.py
+python 02_Code/Python/06_revision_estimates.py
+python 02_Code/Python/07_sensitivity.py
+python 02_Code/Python/08_revision_figures.py
+```
+
+Tested with Python 3.13, NumPy 2.5.3, pandas 3.0.5, SciPy 1.18.1, JAX 0.12.1,
+NumPyro 0.22.0. Seed 20260616. With the raw files, first run
+`00_sample_flow.py`, then `09_extract_extended.py` and
+`10_extended_sensitivity.py`, setting `ICFES_RAW_ROOT`. Script 09 writes to
+`01_Data/restricted/`, which is excluded from version control and must not be
+shared. Outputs are in `03_Results/Tables/revision/` and
+`03_Results/Figures/revision/`.
+
+**Re-identification.** The released files carry no names or identifiers, but
+some combinations of variables are rare. Do not attempt to identify anyone.
+
+---
+
+## Quick start (version 1)
 
 From this directory:
 

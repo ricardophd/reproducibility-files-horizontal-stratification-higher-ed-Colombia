@@ -1,13 +1,12 @@
 cff-version: 1.2.0
 message: "If you use these materials, please cite the article."
 title: >-
-  Gender, Achievement, and Horizontal Stratification in Higher Education:
-  Field-Specific Evidence from Large-Scale National Assessments in Colombia
-  (reproducibility files)
+  Gender, Achievement, and Field of Study among 2022 Exit-Assessment Takers in
+  Colombia: Evidence from Linked National Assessments (reproducibility files)
 abstract: >-
-  De-identified data, analysis code, and complete output reproducing the
-  field-specific and selection-weighted analyses of gender differences in
-  field-of-study entry in Colombian higher education.
+  De-identified data, analysis code, and output for the analyses of gender
+  differences in field of study among students who took Colombia's higher
+  education exit assessment in 2022.
 type: software
 authors:
   - family-names: "Gómez"
@@ -28,5 +27,5 @@ keywords:
   - higher education
   - Colombia
 license: MIT
-version: "1.0.0"
-date-released: "2026-08-19"
+version: "2.0.0"
+date-released: "2026-11-30"

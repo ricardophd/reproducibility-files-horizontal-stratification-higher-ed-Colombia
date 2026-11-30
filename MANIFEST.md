@@ -67,3 +67,56 @@ scripts listed in README.md to repeat the check.
 | `05_Reporting_checklists/STROBE_checklist_cross_sectional.pdf` | 88 | Same checklist as PDF |
 | `05_Reporting_checklists/SAGER_checklist.docx` | 38 | Completed SAGER checklist for sex and gender reporting |
 | `05_Reporting_checklists/SAGER_checklist.pdf` | 46 | Same checklist as PDF |
+
+## Version 2 additions
+
+| File | Size (KB) |
+|---|---|
+| `01_Data/analytic_model_field_data_dedup.csv` | 7,858 |
+| `01_Data/selection_cell_counts_dedup.csv` | 55 |
+| `02_Code/Python/00_sample_flow.py` | 11 |
+| `02_Code/Python/05_fit_multinomial.py` | 1 |
+| `02_Code/Python/06_revision_estimates.py` | 5 |
+| `02_Code/Python/07_sensitivity.py` | 4 |
+| `02_Code/Python/08_revision_figures.py` | 6 |
+| `02_Code/Python/09_extract_extended.py` | 3 |
+| `02_Code/Python/10_extended_sensitivity.py` | 9 |
+| `02_Code/Python/multinomial.py` | 8 |
+| `03_Results/Figures/revision/fig1_sample_flow.pdf` | 16 |
+| `03_Results/Figures/revision/fig1_sample_flow.png` | 288 |
+| `03_Results/Figures/revision/fig1_sample_flow.tiff` | 418 |
+| `03_Results/Figures/revision/fig2_differences.pdf` | 28 |
+| `03_Results/Figures/revision/fig2_differences.png` | 263 |
+| `03_Results/Figures/revision/fig2_differences.tiff` | 481 |
+| `03_Results/Figures/revision/fig2_differences_noses.pdf` | 28 |
+| `03_Results/Figures/revision/fig2_differences_noses.png` | 263 |
+| `03_Results/Figures/revision/fig2_differences_noses.tiff` | 481 |
+| `03_Results/Figures/revision/fig3_ratios.pdf` | 30 |
+| `03_Results/Figures/revision/fig3_ratios.png` | 289 |
+| `03_Results/Figures/revision/fig3_ratios.tiff` | 558 |
+| `03_Results/Figures/revision/fig3_ratios_noses.pdf` | 29 |
+| `03_Results/Figures/revision/fig3_ratios_noses.png` | 288 |
+| `03_Results/Figures/revision/fig3_ratios_noses.tiff` | 558 |
+| `03_Results/Tables/revision/by_ses_level.csv` | 10 |
+| `03_Results/Tables/revision/calibration_noses.csv` | 8 |
+| `03_Results/Tables/revision/calibration_ses.csv` | 8 |
+| `03_Results/Tables/revision/conditional_profile_noses.csv` | 30 |
+| `03_Results/Tables/revision/conditional_profile_ses.csv` | 30 |
+| `03_Results/Tables/revision/math_vs_language_noses.csv` | 7 |
+| `03_Results/Tables/revision/math_vs_language_ses.csv` | 7 |
+| `03_Results/Tables/revision/mcmc_diagnostics.csv` | 1 |
+| `03_Results/Tables/revision/offsets_noses.csv` | 26 |
+| `03_Results/Tables/revision/offsets_ses.csv` | 26 |
+| `03_Results/Tables/revision/overall_noses.csv` | 2 |
+| `03_Results/Tables/revision/overall_ses.csv` | 2 |
+| `03_Results/Tables/revision/same_quintile_noses.csv` | 31 |
+| `03_Results/Tables/revision/same_quintile_ses.csv` | 31 |
+| `03_Results/Tables/revision/sample_flow.csv` | 1 |
+| `03_Results/Tables/revision/sens_extended.csv` | 145 |
+| `03_Results/Tables/revision/sens_extended_noses.csv` | 145 |
+| `03_Results/Tables/revision/sens_fixed_effects.csv` | 2 |
+| `03_Results/Tables/revision/sens_fixed_effects_noses.csv` | 2 |
+| `03_Results/Tables/revision/sens_math_quintile.csv` | 30 |
+| `03_Results/Tables/revision/sens_tipping_point_noses.csv` | 1 |
+| `03_Results/Tables/revision/sens_tipping_point_ses.csv` | 1 |
+| `03_Results/Tables/revision/sens_weight_diagnostics.csv` | 1 |

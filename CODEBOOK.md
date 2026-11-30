@@ -4,15 +4,34 @@
 
 ---
 
+## 0. Version 2 changes
+
+- `analytic_model_field_data_dedup.csv` (124,342 rows, one per student) and
+  `selection_cell_counts_dedup.csv` replace the version 1 files, which counted
+  2,024 students twice.
+- The higher education assessment is taken near the end of undergraduate study;
+  taking it does not show that a degree was completed.
+- The four-area STEM grouping, including health sciences, is a classification
+  adopted by the authors; no official source for it was confirmed.
+- Estimates are average marginal effects from one multinomial model. The
+  "held at Q3" and modal-category conventions in section 5 apply to version 1
+  (and to `conditional_profile_*.csv`).
+- Revision tables: `diff` is women minus men in percentage points; `rr` is the
+  risk ratio women/men; `lo`, `hi`, `rr_lo`, `rr_hi` bound 95 percent
+  intervals; `pr_rr_080_125` (and similar) is the posterior probability that
+  `rr` lies in that range; `pr_abs_1pp` that the absolute difference is under
+  one point. `_ses` and `_noses` mark models with and without socioeconomic
+  level.
+
 ## 1. Data sources
 
 Two compulsory national assessments administered by the Colombian Institute for
 Educational Evaluation:
 
 - A **secondary exit examination**, taken at the end of high school by
-  essentially all students completing secondary education.
-- A **higher education competency assessment**, taken at the point of
-  completing an undergraduate degree, which is a graduation requirement.
+  students completing secondary education.
+- A **higher education competency assessment**, taken near the end of an
+  undergraduate programme, which is a graduation requirement.
 
 Individual records are linked through official crosswalk files supplied by the
 institute. The analytic sample covers students who took the higher education
@@ -22,7 +41,8 @@ from 2014 second semester through 2018 second semester.
 | Population | N |
 |---|---|
 | Secondary examinees, nine cohorts, valid gender and achievement | 2,792,844 |
-| Linked to a 2022 higher education record and analysable | 126,366 |
+| Linked to a 2022 higher education record and analysable (version 1 file, with repeated records) | 126,366 |
+| Distinct students, version 2 | 124,342 |
 
 ---
 
@@ -81,7 +101,7 @@ cutpoints, quintiles are assigned on average ranks instead.
 ### STEM_AREA
 
 Binary. Takes the value 1 if the programme falls in the conventional STEM
-grouping used in Colombian official statistics, which comprises engineering
+grouping adopted here, which comprises engineering
 and architecture, health sciences, mathematics and natural sciences, and
 agronomy and veterinary sciences. Takes the value 0 otherwise. Retained so that
 the pooled specification can be compared against the disaggregated one.
