@@ -1,6 +1,8 @@
 # Reproducibility files
 
-**Gender, Achievement, and Horizontal Stratification in Higher Education: Field-Specific Evidence from Large-Scale National Assessments in Colombia**
+**Gender, Achievement, and Field of Study among 2022 Exit-Assessment Takers in Colombia: Evidence from Linked National Assessments**
+
+(Version 1 title: *Gender, Achievement, and Horizontal Stratification in Higher Education: Field-Specific Evidence from Large-Scale National Assessments in Colombia*.)
 
 Ricardo L. Gómez (corresponding author, rleon.gomez@udea.edu.co) and
 Ana María Suárez-Mesa
@@ -22,8 +24,8 @@ further below reproduce version 1 and are kept for the record.
 Version 1 kept both copies for linked students, so its analytic file has
 126,366 rows for 124,342 students. Use the files ending in `_dedup.csv`.
 Saber Pro takers may not yet have graduated (institutions may register students
-with at least 75 percent of credits), so "degree completion", used below for
-version 1, is not accurate.
+with at least 75 percent of credits), so taking the assessment does not show
+that a degree was completed, as version 1 stated.
 
 | Script (in `02_Code/Python/`) | Purpose | Needs raw files |
 |---|---|---|
@@ -148,7 +150,7 @@ secondary examinees.
 | `n_linked` | Of those, the number appearing in the analytic sample |
 
 The ratio `n_linked / N_pop` is the probability that a student with those
-characteristics reaches degree completion and enters the analytic population.
+characteristics takes the exit assessment and enters the analytic population.
 This file contains counts only, no individual records.
 
 ### Privacy
@@ -286,13 +288,19 @@ files and are detected automatically from the header line.
 
 ## Scope
 
-The analytic population consists of students who completed an undergraduate
-degree and took the terminal competency assessment in 2022, which is a
-graduation requirement and therefore close to a census of that population.
-Because the secondary examination is also compulsory, the composition of this
-population relative to the full national cohort is directly measurable, and
-`02_selection_weighting.py` reports both the composition and estimates
-reweighted to that cohort.
+The analytic population consists of students who took the higher education exit
+assessment (Saber Pro) in 2022 and whose Saber 11 record, from the nine
+administrations between 2014-2 and 2018-2, could be linked. Taking Saber Pro is
+a graduation requirement, but students may take it before graduating, so these
+records do not show degree completion. Only one exit year is observed. The
+results describe this population; they are not estimates of enrolment among all
+secondary leavers.
+
+The secondary cohort provides a denominator that shows how the linked sample
+differs from it. Weighting to that denominator
+(`02_selection_weighting.py` for version 1, `07_sensitivity.py` for version 2)
+is a check of sensitivity to composition and does not correct selection related
+to field of study or to unmeasured traits.
 
 ---
 
@@ -305,13 +313,20 @@ as section names, since the article has no page numbers.
 
 ## How to cite
 
-Gómez, R. L., & Suárez-Mesa, A. M. (2026). *Gender, achievement, and
-horizontal stratification in higher education: Field-specific evidence from
-large-scale national assessments in Colombia*. [Journal, volume, pages, DOI to
-be added on publication].
+Published article (version 1):
 
-Please cite the article when using these materials. Machine-readable metadata
-is in `CITATION.cff`.
+Gómez, R. L., & Suárez-Mesa, A. M. (2026). Gender, achievement, and horizontal
+stratification in higher education: Field-specific evidence from large-scale
+national assessments in Colombia. *F1000Research*.
+https://doi.org/10.12688/f1000research.189385.1
+
+A revised version (version 2, title above) is in preparation and corrects the
+sample used in version 1. This section will be updated when it is published.
+
+To cite these materials, use the Zenodo record for the release you used.
+Machine-readable metadata is in `CITATION.cff`.
+
+---
 
 ## Contact
 
